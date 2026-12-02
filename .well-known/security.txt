@@ -1,0 +1,6 @@
+# TechnoTrade Alliance : signaler une faille de sécurité
+# Merci de nous écrire avant toute publication. Ne testez que dans le respect de la loi.
+Contact: mailto:contact@technotrade-alliance.com
+Expires: 2027-11-19T23:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://portfolio.technotrade-alliance.com/.well-known/security.txt
