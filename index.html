@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="assets/favicon.png">
+<title>Portfolio du fondateur</title>
+<meta name="description" content="Ingénieur Réseaux et Systèmes au Bénin : infrastructures IT multisites, cybersécurité, salles serveurs. Fondateur de TechnoTrade Alliance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
+<style>
+/* Layout : une colonne éditoriale de 1120 px, bandes pleine largeur, carnet de bord technique (chiffres, journal, fiches). Charte TechnoTrade : bleu nuit + or. */
+:root{
+  --night:#F5F8FD; --panel:#FFFFFF; --panel-2:#FFFFFF;
+  --gold:#A87700; --gold-btn:#F5B301; --gold-soft:#FFC858; --gold-dim:rgba(245,179,1,.14);
+  --blue:#2D8CFF; --blue-soft:#1F5FBF;
+  --text:#0A1E4F; --muted:#4A5B7D;
+  --line:rgba(10,30,79,.10); --line-strong:rgba(10,30,79,.22);
+  --shadow:0 1px 2px rgba(10,30,79,.05),0 10px 30px rgba(10,30,79,.07);
+  --shadow-hi:0 2px 4px rgba(10,30,79,.06),0 18px 40px rgba(10,30,79,.12);
+  --display:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --wrap:1120px;
+  color-scheme:light;
+}
+.dark{--night:#021622;--panel:#0A1E4F;--panel-2:#0d2650;--gold:#F5B301;--blue-soft:#8FB9FF;--text:#EAF1FF;--muted:#A3B5D6;--line:rgba(143,185,255,.16);--line-strong:rgba(143,185,255,.4);color:var(--text)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--text);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media(min-width:720px){.wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+.eyebrow{font:600 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--muted)}
+
+/* En-tête */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(245,248,253,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 15px var(--display)}
+.brand img{width:34px;height:34px;border-radius:50%}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font:600 14px var(--body);text-decoration:none;border:1px solid transparent;transition:background .2s,border-color .2s}
+.btn-gold{background:var(--gold-btn);color:#1a1300;box-shadow:0 6px 18px rgba(245,179,1,.35)}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-line{border-color:var(--line-strong);color:var(--text)}
+.btn-line:hover{border-color:var(--gold-btn);background:var(--panel)}
+@media(max-width:860px){nav{display:none}}
+
+/* Hero */
+.hero{padding-block:72px 64px;background:radial-gradient(900px 460px at 90% -10%,rgba(45,140,255,.16),transparent 70%),radial-gradient(700px 360px at -10% 110%,rgba(245,179,1,.16),transparent 70%),linear-gradient(180deg,#FFFFFF,var(--night))}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.5fr 1fr}}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:700;letter-spacing:-.02em;margin-top:18px}
+.hero h1 span{background:linear-gradient(90deg,#1F5FBF,#2D8CFF 55%,#C98F00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:60ch;margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.idcard{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:14px 14px 24px;display:grid;gap:18px;box-shadow:var(--shadow-hi)}
+.idcard dl{padding:0 12px}
+.visual{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block}
+.photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:1.5px solid var(--gold)}
+.idcard dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;font-size:14px}
+.idcard dt{color:var(--muted)}
+.idcard dd{margin:0}
+.ph{color:var(--gold-soft);font-style:italic}
+
+/* Chiffres */
+.stats{border-block:1px solid var(--line);background:var(--panel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+@media(min-width:800px){.stats .wrap{grid-template-columns:repeat(4,1fr)}}
+.stat{padding:26px 18px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+@media(max-width:799px){.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+.stat b{display:block;font:700 clamp(28px,3.4vw,40px)/1 var(--display);color:var(--gold);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
+
+section{padding-block:80px}
+.sec-head{display:grid;gap:12px;margin-bottom:40px;max-width:720px}
+.sec-head h2{font-size:clamp(26px,3.4vw,38px);font-weight:700}
+
+/* Projet phare */
+.case{display:grid;gap:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow-hi)}
+@media(min-width:900px){.case{grid-template-columns:1fr 1fr}}
+.case-intro{padding:36px;display:grid;gap:16px;align-content:start;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.case-intro{border-bottom:0;border-right:1px solid var(--line)}}
+.case-intro h3{font-size:clamp(22px,2.4vw,28px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line-strong);color:var(--blue-soft)}
+.case-steps{padding:36px;display:grid;gap:22px;margin:0;list-style:none;counter-reset:s}
+.case-steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;counter-increment:s}
+.case-steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font:600 14px var(--display)}
+.case-steps h4{margin:2px 0 4px;font:600 16px var(--display)}
+.case-steps p{color:var(--muted);font-size:15px}
+.result{margin:0 36px 36px;padding:18px 20px;border-radius:14px;background:var(--gold-dim);border:1px solid rgba(245,179,1,.35);font-size:15px}
+@media(min-width:900px){.result{grid-column:1/-1}}
+.result strong{color:var(--gold)}
+
+/* Réalisations */
+.works{display:grid;gap:20px;grid-template-columns:1fr;align-items:start}
+@media(min-width:760px){.works{grid-template-columns:1fr 1fr}}
+.work{border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px;align-content:start;background:var(--panel-2);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.work:hover{transform:translateY(-3px);box-shadow:var(--shadow-hi)}
+.work .kind{font:600 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--blue-soft)}
+.work h3{font-size:21px}
+.work p{color:var(--muted);font-size:15px}
+.work ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:4px}
+.work .link{color:var(--gold);font-weight:600;text-decoration:none;font-size:14px}
+.work .link:hover{text-decoration:underline}
+
+.guides{display:grid;gap:14px;grid-template-columns:1fr;margin-top:6px}
+@media(min-width:560px){.guides{grid-template-columns:1fr 1fr}}
+.guide{display:grid;gap:6px;padding:16px;border-radius:12px;border:1px solid var(--line);background:var(--night);text-decoration:none;transition:border-color .2s}
+.guide:hover{border-color:var(--gold-btn);background:var(--panel)}
+.guide b{font:600 14.5px/1.35 var(--display)}
+.guide span{font-size:13px;color:var(--muted)}
+
+/* Parcours */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid var(--line-strong);margin-left:6px}
+.job{position:relative;padding:0 0 36px 28px;display:grid;gap:8px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--night);border:2px solid var(--blue-soft)}
+.job.now::before{border-color:var(--gold-btn);background:var(--gold-btn);box-shadow:0 0 0 5px var(--gold-dim)}
+.job:last-child{padding-bottom:0}
+.when{font:600 13px var(--body);color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.job h3{font-size:19px}
+.org{color:var(--blue-soft);font-size:14.5px}
+.job ul{margin:4px 0 0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:4px;max-width:75ch}
+
+/* Compétences */
+.skills{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:900px){.skills{grid-template-columns:repeat(3,1fr)}}
+.skillset{padding:26px;border-radius:18px;border:1px solid var(--line);display:grid;gap:14px;align-content:start;background:var(--panel);box-shadow:var(--shadow)}
+.skillset h3{font-size:17px;display:flex;align-items:center;gap:10px}
+.lvl{display:inline-flex;gap:3px}
+.lvl i{width:8px;height:8px;border-radius:2px;background:var(--line-strong)}
+.lvl i.on{background:var(--gold-btn)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13.5px;padding:6px 12px;border-radius:8px;background:var(--night);border:1px solid var(--line)}
+
+/* Certifications */
+.certs{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.certs{grid-template-columns:1fr 1fr}}
+.cert{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:var(--panel-2);box-shadow:var(--shadow)}
+.seal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold-btn);background:var(--gold-dim);color:var(--gold);font:700 12px var(--display);text-align:center;line-height:1.05}
+.cert.pending{box-shadow:none;background:transparent;border-style:dashed}
+.cert.pending .seal{background:transparent;border-style:dashed}
+.cert b{display:block;font:600 15px/1.35 var(--display)}
+.cert span{font-size:13.5px;color:var(--muted)}
+.edu{margin-top:36px;display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:760px){.edu{grid-template-columns:1fr 1fr}}
+.edu > div{display:grid;gap:10px;align-content:start}
+.edu h3{font-size:17px}
+.edu ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+.lang{display:flex;flex-wrap:wrap;gap:10px}
+
+
+/* Services */
+.services{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.services{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.services{grid-template-columns:repeat(4,1fr)}}
+.svc{padding:26px;border-radius:18px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);display:grid;gap:12px;align-content:start;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow-hi)}
+.svc .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--gold-dim);color:var(--gold)}
+.svc h3{font-size:18px}
+.svc p{color:var(--muted);font-size:15px}
+.svc .proof{font-size:13px;color:var(--blue-soft);font-weight:600}
+.svc-cta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;color:var(--muted)}
+/* Travaux pratiques : code */
+.lab{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:960px){.lab{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.lab-text{display:grid;gap:16px;min-width:0}
+.lab-text h3{font-size:clamp(21px,2.2vw,26px)}
+.lab-steps{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:l}
+.lab-steps li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:15px;color:var(--muted);counter-increment:l}
+.lab-steps li::before{content:counter(l);width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:var(--gold-dim);color:var(--gold);font:700 12px var(--display)}
+.lab-steps code,.lab-text code{font-family:var(--mono);font-size:.92em;background:var(--night);border:1px solid var(--line);padding:1px 6px;border-radius:5px;color:var(--text)}
+.code{min-width:0;border-radius:18px;overflow:hidden;background:#0B1730;box-shadow:var(--shadow-hi);border:1px solid rgba(143,185,255,.18)}
+.code-top{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(143,185,255,.14);font:500 12.5px var(--mono);color:#A3B5D6}
+.code-top i{width:10px;height:10px;border-radius:50%;background:#3a4a6b}
+.code-top i:first-child{background:#F5B301}
+.code-top span{margin-left:8px}
+.code pre{margin:0;padding:18px 20px;overflow-x:auto;font:400 13.5px/1.7 var(--mono);color:#EAF1FF;tab-size:4}
+.code .c{color:#7d93b8}.code .k{color:#FFC858}.code .s{color:#8FE3B0}.code .f{color:#8FB9FF}
+.badge-src{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:6px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--muted);justify-self:start;max-width:100%}
+
+/* Contact */
+.contact{background:radial-gradient(700px 360px at 100% 0%,rgba(45,140,255,.22),transparent 70%),linear-gradient(140deg,#0A1E4F,#021622)}
+.contact-grid{display:grid;gap:32px;grid-template-columns:1fr}
+@media(min-width:900px){.contact-grid{grid-template-columns:1.2fr 1fr;align-items:center}}
+.contact h2{font-size:clamp(28px,3.6vw,42px)}
+.channels{display:grid;gap:12px}
+.channel{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:16px 18px;border-radius:12px;border:1px solid var(--line);background:var(--night);font-size:15px;align-items:center}
+.channel span{color:var(--muted);font-size:13px}
+.channel a,.channel b{font-weight:600;word-break:break-word;text-decoration:none}
+.channel a:hover{color:var(--gold-btn)}
+footer{padding-block:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/logo-emblem.webp" alt="">Le fondateur de TechnoTrade Alliance</a>
+    <nav aria-label="Sections"><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projet">Projet phare</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#labo">Code</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+    </ul></nav>
+    <a class="btn btn-gold" href="#contact">Me contacter</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-block:72px 56px">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Ingénieur Réseaux et Systèmes · Bénin</p>
+      <h1>Je conçois, sécurise et fais tourner <span>des infrastructures IT multisites.</span></h1>
+      <p class="lead">Près de 10 ans d'expérience sur le terrain, dans l'agro-industrie et la logistique. Aujourd'hui responsable de l'informatique de 18 sites dans une société agro-industrielle, et fondateur de TechnoTrade Alliance, où je mets cette expérience au service des entreprises et des particuliers.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#contact">Discuter d'un projet</a>
+        <a class="btn btn-line" href="#services">Voir ce que je propose</a>
+      </div>
+    </div>
+    <aside class="idcard" aria-label="En bref">
+      <img class="visual" src="assets/visuel-logo.webp" alt="TechnoTrade Alliance : technologies fiables, solutions intelligentes, commerce global">
+      <dl>
+        <dt>Basé à</dt><dd>Bénin, mobile à l'international</dd>
+        <dt>Spécialités</dt><dd>Réseaux Cisco, pare-feu FortiGate, Windows Server</dd>
+        <dt>Diplôme</dt><dd>Master 2 Télécoms et Réseaux (UCAO)</dd>
+        <dt>Certifié</dt><dd>Fortinet FCA et FCF, Google Cybersecurity</dd>
+        <dt>Langues</dt><dd>Français, anglais (B1), fon</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<div class="stats dark" aria-label="Chiffres clés">
+  <div class="wrap">
+    <div class="stat"><b>~10 ans</b><span>d'administration d'infrastructures IT</span></div>
+    <div class="stat"><b>18 sites</b><span>sous ma responsabilité : 2 usines et 16 boutiques</span></div>
+    <div class="stat"><b>½ journée</b><span>d'interruption pour migrer une salle serveurs en un week-end</span></div>
+    <div class="stat"><b>20 à 30</b><span>incidents et demandes traités chaque mois</span></div>
+  </div>
+</div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Services</p>
+      <h2>Ce que je peux faire pour vous</h2>
+      <p class="muted">Les mêmes savoir-faire que j'applique chaque jour sur 18 sites, proposés aux entreprises et aux particuliers via TechnoTrade Alliance.</p>
+    </div>
+    <div class="services">
+      <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>Sécuriser votre réseau</h3>
+        <p>Audit, configuration de pare-feu, segmentation en VLAN, accès à distance par VPN.</p>
+        <p class="proof">FortiGate, Cisco · certifié Fortinet</p></article>
+      <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01"/></svg></span>
+        <h3>Créer ou déménager une salle serveurs</h3>
+        <p>Conception, câblage structuré et fibre, planification de la bascule pour couper le moins possible.</p>
+        <p class="proof">Une migration faite en un week-end</p></article>
+      <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span>
+        <h3>Gérer vos utilisateurs et serveurs</h3>
+        <p>Windows Server, Active Directory, stratégies de groupe, Microsoft 365, sauvegardes.</p>
+        <p class="proof">Environ 30 utilisateurs gérés au quotidien</p></article>
+      <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Former et accompagner vos équipes</h3>
+        <p>Prise en main des outils, bons réflexes de sécurité, support à distance.</p>
+        <p class="proof">Personnel de 2 usines et 16 points de vente formé</p></article>
+    </div>
+    <div class="svc-cta"><a class="btn btn-gold" href="https://technotrade-alliance.com" target="_blank" rel="noopener">Demander un devis ↗</a><span>Diagnostic de 2 heures offert aux entreprises.</span></div>
+  </div>
+</section>
+
+<section id="projet" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Projet phare</p>
+      <h2>Deux nouvelles salles serveurs, une migration en un seul week-end</h2>
+    </div>
+    <article class="case">
+      <div class="case-intro">
+        <h3>Deux usines agro-industrielles en production</h3>
+        <p class="muted">Deux usines avaient besoin de salles serveurs neuves. L'enjeu : déplacer tout le réseau sans arrêter la production.</p>
+        <div class="tags">
+          <span class="tag">Conception de salle serveurs</span>
+          <span class="tag">Fibre optique</span>
+          <span class="tag">Cisco</span>
+          <span class="tag">FortiGate</span>
+          <span class="tag">Gestion de projet</span>
+        </div>
+      </div>
+      <ol class="case-steps">
+        <li><div><h4>Concevoir</h4><p>Pilotage de la conception et de la construction des deux nouvelles salles serveurs.</p></div></li>
+        <li><div><h4>Planifier</h4><p>Préparation du transfert de l'ensemble des équipements : panneaux de brassage optiques, routeurs, commutateurs et serveurs.</p></div></li>
+        <li><div><h4>Basculer</h4><p>Migration de la première usine réalisée en un seul week-end, puis remise en service et contrôle.</p></div></li>
+      </ol>
+      <p class="result"><strong>Résultat :</strong> une demi-journée d'interruption de service seulement pour tout le transfert de l'usine.</p>
+    </article>
+  </div>
+</section>
+
+<section id="realisations" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Réalisations entrepreneuriales</p>
+      <h2>Ce que j'ai construit avec TechnoTrade Alliance</h2>
+      <p class="muted">Des projets conçus, mis en ligne et maintenus de bout en bout.</p>
+    </div>
+    <div class="works">
+      <article class="work">
+        <p class="kind">Site web · en ligne</p>
+        <h3>technotrade-alliance.com</h3>
+        <p>Le site vitrine de l'entreprise, de l'achat du domaine à la mise en production.</p>
+        <ul>
+          <li>Hébergement Netlify et formulaire de demande de devis</li>
+          <li>DNS chez Cloudflare, HTTPS, DNSSEC activé</li>
+          <li>Redirection des e-mails du domaine (Cloudflare Email Routing)</li>
+          <li>Référencement local, page 404 et version mobile soignées</li>
+        </ul>
+        <a class="link" href="https://technotrade-alliance.com" target="_blank" rel="noopener">Visiter le site ↗</a>
+      </article>
+      <article class="work">
+        <p class="kind">Application web · en ligne</p>
+        <h3>Akwe</h3>
+        <p>La caisse, le stock et le carnet de dettes des commerçants, même sans réseau. Conçue, développée et mise en production de bout en bout.</p>
+        <ul>
+          <li>Ventes en espèces, à crédit ou par Mobile Money (FedaPay), reçus PDF partagés par WhatsApp ou SMS</li>
+          <li>Stock avec alertes, carnet de dettes avec relances WhatsApp, bilan par jour, semaine ou mois avec marge</li>
+          <li>Travail sans réseau : données gardées sur le téléphone, synchronisées au retour de la connexion</li>
+          <li>Rôles propriétaire et vendeur, codes PIN chiffrés, droits vérifiés côté serveur</li>
+          <li><a href="https://app.technotrade-alliance.com/confidentialite" target="_blank" rel="noopener" style="color:var(--blue-soft)">Politique de confidentialité publiée ↗</a> : données gardées, droits des utilisateurs, suppression du compte</li>
+        </ul>
+        <div class="tags"><span class="tag">React</span><span class="tag">Application installable (PWA)</span><span class="tag">IndexedDB</span><span class="tag">Supabase</span><span class="tag">Vercel</span><span class="tag">Brevo</span><span class="tag">FedaPay</span><span class="tag">Cloudflare</span></div>
+        <a class="link" href="https://app.technotrade-alliance.com" target="_blank" rel="noopener">Essayer Akwe ↗</a>
+      </article>
+      <article class="work">
+        <p class="kind">Édition · 4 guides publiés</p>
+        <h3>256 pages pour apprendre à se protéger</h3>
+        <p>Des guides pratiques en français, pensés pour l'Afrique francophone, vendus sur la boutique Chariow de TechnoTrade.</p>
+        <div class="guides">
+          <a class="guide" href="https://itkyfzwk.mychariow.market/prd_jvvusyqp" target="_blank" rel="noopener"><b>Débuter en réseaux et cybersécurité depuis l'Afrique</b><span>Feuille de route sur 12 mois · 58 pages</span></a>
+          <a class="guide" href="https://itkyfzwk.mychariow.market/prd_jgsu0p6f" target="_blank" rel="noopener"><b>Kit cybersécurité pour PME</b><span>Checklist 40 points, 6 modèles · 78 pages</span></a>
+          <a class="guide" href="https://itkyfzwk.mychariow.market/prd_c3sexlhd" target="_blank" rel="noopener"><b>Sécuriser WhatsApp, Mobile Money et Facebook</b><span>15 réglages en 30 minutes · 58 pages</span></a>
+          <a class="guide" href="https://itkyfzwk.mychariow.market/prd_wbqgt01r" target="_blank" rel="noopener"><b>Des visuels et des vidéos qui vendent</b><span>10 ateliers Canva et CapCut · 62 pages</span></a>
+        </div>
+      </article>
+      <article class="work">
+        <p class="kind">Laboratoire · red team / blue team</p>
+        <h3>Cycle d'attaque et de défense sur Active Directory</h3>
+        <p>Un laboratoire isolé monté de bout en bout pour pratiquer l'attaque, la détection et le durcissement d'un domaine Windows, puis transposer ces réflexes à la sécurisation des réseaux clients.</p>
+        <ul>
+          <li>Domaine Active Directory (Windows Server 2022) segmenté par pare-feu pfSense en zones « corp » et « rouge », avec une machine attaquante Kali isolée</li>
+          <li>Attaques jouées puis neutralisées : Kerberoasting, AS-REP Roasting, compte à privilèges excessif, partage de fichiers trop ouvert</li>
+          <li>Détection côté défense : journaux Windows et Sysmon, règles SIEM sur les tickets Kerberos faibles (RC4) et les élévations de droits</li>
+          <li>Durcissement : chiffrement AES et mots de passe longs, cloisonnement des comptes d'administration, politique inter-zones type FortiGate</li>
+          <li>Chaque attaque reliée à sa détection et à sa remédiation, cartographiée sur MITRE ATT&amp;CK, la cyber kill chain et le NIST</li>
+        </ul>
+        <div class="tags"><span class="tag">Active Directory</span><span class="tag">Windows Server 2022</span><span class="tag">pfSense</span><span class="tag">Kali Linux</span><span class="tag">Sysmon</span><span class="tag">SIEM</span><span class="tag">MITRE ATT&amp;CK</span></div>
+      </article>
+      <article class="work">
+        <p class="kind">Laboratoire · cybersécurité</p>
+        <h3>Banc d'essai de scan de vulnérabilités</h3>
+        <p>D'abord monté en local sous Windows, le banc tourne maintenant sur un VPS dans le cloud, pour préparer l'offre de surveillance de sécurité de TechnoTrade.</p>
+        <ul>
+          <li>Serveur VPS Ubuntu chez DigitalOcean, durci avant la mise en service</li>
+          <li>Scan de vulnérabilités avec Nuclei dans un conteneur Docker, sur des cibles autorisées uniquement</li>
+          <li>Scans lancés automatiquement à intervalle régulier (cron)</li>
+          <li>Rapports générés et envoyés automatiquement avec n8n et un script PowerShell</li>
+        </ul>
+        <div class="tags"><span class="tag">DigitalOcean</span><span class="tag">Ubuntu</span><span class="tag">Docker</span><span class="tag">Nuclei</span><span class="tag">n8n</span><span class="tag">cron</span><span class="tag">PowerShell</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="labo" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Travaux pratiques · Python</p>
+      <h2>Automatiser le contrôle d'accès</h2>
+    </div>
+    <div class="lab">
+      <div class="lab-text">
+        <span class="badge-src">Laboratoire du Google Cybersecurity Professional Certificate</span>
+        <h3>Mettre à jour une liste d'adresses IP autorisées</h3>
+        <p class="muted">L'accès à un contenu restreint dépend d'une liste d'adresses IP autorisées, le fichier <code>allow_list.txt</code>. Quand des accès doivent être retirés, les supprimer à la main est lent et source d'erreurs. J'ai écrit un algorithme qui fait la mise à jour automatiquement.</p>
+        <ol class="lab-steps">
+          <li><span>Ouvrir le fichier avec <code>with open()</code>, qui le referme tout seul</span></li>
+          <li><span>Lire son contenu avec <code>.read()</code> et le transformer en liste avec <code>.split()</code></span></li>
+          <li><span>Parcourir la liste de suppression <code>remove_list</code> avec une boucle <code>for</code></span></li>
+          <li><span>Vérifier que l'adresse existe avant de la retirer avec <code>.remove()</code>, pour éviter une erreur</span></li>
+          <li><span>Réécrire le fichier avec <code>.join()</code> et le mode <code>"w"</code></span></li>
+        </ol>
+        <p class="muted"><b style="color:var(--text)">Résultat :</b> les adresses retirées perdent l'accès au contenu restreint, sans aucune modification manuelle du fichier.</p>
+      </div>
+      <figure class="code" style="margin:0" aria-label="Code Python de l'algorithme">
+        <div class="code-top"><i></i><i></i><i></i><span>mise_a_jour_allow_list.py</span></div>
+        <pre><code><span class="c"># Fichier contenant les adresses IP autorisées</span>
+import_file = <span class="s">"allow_list.txt"</span>
+
+<span class="c"># Adresses qui ne doivent plus avoir accès (exemple)</span>
+remove_list = [<span class="s">"192.168.97.225"</span>, <span class="s">"192.168.158.170"</span>,
+               <span class="s">"192.168.201.40"</span>, <span class="s">"192.168.58.57"</span>]
+
+<span class="c"># Lire le fichier et le convertir en liste</span>
+<span class="k">with</span> <span class="f">open</span>(import_file, <span class="s">"r"</span>) <span class="k">as</span> file:
+    ip_addresses = file.<span class="f">read</span>()
+ip_addresses = ip_addresses.<span class="f">split</span>()
+
+<span class="c"># Retirer chaque adresse de la liste de suppression</span>
+<span class="k">for</span> element <span class="k">in</span> remove_list:
+    <span class="k">if</span> element <span class="k">in</span> ip_addresses:
+        ip_addresses.<span class="f">remove</span>(element)
+
+<span class="c"># Réécrire le fichier, une adresse par ligne</span>
+ip_addresses = <span class="s">"\n"</span>.<span class="f">join</span>(ip_addresses)
+<span class="k">with</span> <span class="f">open</span>(import_file, <span class="s">"w"</span>) <span class="k">as</span> file:
+    file.<span class="f">write</span>(ip_addresses)</code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="parcours" style="background:var(--panel);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Parcours</p>
+      <h2>De la banque à l'agro-industrie</h2>
+    </div>
+    <ol class="timeline">
+      <li class="job now">
+        <p class="when">10/2020 – aujourd'hui</p>
+        <h3>Correspondant IT, responsable informatique régional</h3>
+        <p class="org">Société agro-industrielle, Bénin · CDI · 2 usines et 16 points de vente</p>
+        <ul>
+          <li>Déploiement et gestion de l'infrastructure de 2 usines (environ 30 utilisateurs) : FortiGate, Cisco, serveurs, postes</li>
+          <li>Active Directory, GPO, DNS et DHCP sur les serveurs Windows des usines</li>
+          <li>Support de 16 points de vente connectés en 4G, diagnostic à distance</li>
+          <li>Téléphonie IP et contrôle d'accès biométrique en usine</li>
+          <li>Sauvegardes, inventaire du parc et formation de tout le personnel aux logiciels métiers</li>
+        </ul>
+      </li>
+      <li class="job">
+        <p class="when">12/2016 – 09/2020</p>
+        <h3>Statisticien et chargé informatique</h3>
+        <p class="org">ATRAL, Terminal à conteneurs d'Allada · CDI</p>
+        <ul>
+          <li>Administration du réseau local du terminal (environ 12 postes et un serveur)</li>
+          <li>Tableaux de bord KPI et statistiques d'exploitation pour la direction</li>
+        </ul>
+      </li>
+      <li class="job">
+        <p class="when">10/2015 – 07/2016</p>
+        <h3>Assistant responsable sécurité (stage)</h3>
+        <p class="org">BGFIBank Bénin</p>
+        <ul><li>Contrôle d'accès physique biométrique et supervision de la vidéosurveillance</li></ul>
+      </li>
+      <li class="job">
+        <p class="when">01/2014 – 07/2014</p>
+        <h3>Ingénieur télécoms et réseaux (stage)</h3>
+        <p class="org">Bénin Télécoms SA</p>
+        <ul><li>Interconnexion de sites distants : boucle locale radio, antennes, routeurs et fibre optique</li></ul>
+      </li>
+      <li class="job">
+        <p class="when">08/2012 – 06/2013</p>
+        <h3>Ingénieur télécoms et réseaux (stage)</h3>
+        <p class="org">La Poste du Bénin</p>
+        <ul><li>Réseau d'une vingtaine de sites, VPN IPSec entre sites, audits de sécurité</li></ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Compétences</p>
+      <h2>Ce que je maîtrise, et à quel niveau</h2>
+    </div>
+    <div class="skills">
+      <div class="skillset">
+        <h3>Maîtrise avancée <span class="lvl" aria-label="niveau 3 sur 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></h3>
+        <div class="chips">
+          <span class="chip">Routage et commutation Cisco</span><span class="chip">Pare-feu FortiGate</span><span class="chip">VLAN</span><span class="chip">VPN IPSec</span><span class="chip">LAN / WAN</span><span class="chip">TCP/IP</span><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">GPO</span><span class="chip">DNS / DHCP</span><span class="chip">Microsoft 365</span><span class="chip">GLPI</span><span class="chip">Fibre optique</span><span class="chip">VoIP</span><span class="chip">Vidéosurveillance</span><span class="chip">Contrôle d'accès</span>
+        </div>
+      </div>
+      <div class="skillset">
+        <h3>Maîtrise opérationnelle <span class="lvl" aria-label="niveau 2 sur 3"><i class="on"></i><i class="on"></i><i></i></span></h3>
+        <div class="chips">
+          <span class="chip">Linux (Ubuntu Server)</span><span class="chip">Kali Linux</span><span class="chip">VMware</span><span class="chip">Hyper-V</span><span class="chip">Tests d'intrusion (labo)</span><span class="chip">Sysmon</span><span class="chip">SIEM</span><span class="chip">Docker</span><span class="chip">VPS DigitalOcean</span><span class="chip">Nuclei</span><span class="chip">n8n</span><span class="chip">OSPF</span><span class="chip">Cisco ASA</span><span class="chip">SQL Server</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Netlify</span><span class="chip">Cloudflare DNS</span><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Vercel</span>
+        </div>
+      </div>
+      <div class="skillset">
+        <h3>En progression <span class="lvl" aria-label="niveau 1 sur 3"><i class="on"></i><i></i><i></i></span></h3>
+        <div class="chips">
+          <span class="chip">BGP</span><span class="chip">SD-WAN</span><span class="chip">IDS</span><span class="chip">Microsoft Azure</span><span class="chip">AWS</span><span class="chip">Oracle Database</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Certifications et formation</p>
+      <h2>Des compétences vérifiables</h2>
+      <p class="muted">Toutes les certifications obtenues sont vérifiables sur Credly.</p>
+    </div>
+    <div class="certs">
+      <div class="cert"><div class="seal">FCA</div><div><b>Fortinet Certified Associate in Cybersecurity (NSE 3)</b><span>2025 · valide jusqu'en 2027</span></div></div>
+      <div class="cert"><div class="seal">FCF</div><div><b>Fortinet Certified Fundamentals in Cybersecurity</b><span>2025 · valide jusqu'en 2027</span></div></div>
+      <div class="cert"><div class="seal">G</div><div><b>Google Cybersecurity Professional Certificate</b><span>Coursera · 2025</span></div></div>
+      <div class="cert"><div class="seal">EH</div><div><b>Ethical Hacker</b><span>Cisco Networking Academy · 2025</span></div></div>
+    </div>
+    <h3 style="font-size:17px;margin:32px 0 14px">En cours</h3>
+    <div class="certs">
+      <div class="cert pending"><div class="seal">CC</div><div><b>ISC2 Certified in Cybersecurity (CC)</b><span>Examen en préparation · cours officiel terminé en 2025</span></div></div>
+      <div class="cert pending"><div class="seal">CCNA</div><div><b>Cisco CCNA</b><span>Examen en préparation · formation AXCS IT suivie en 2024</span></div></div>
+    </div>
+    <div class="edu">
+      <div>
+        <h3>Diplômes</h3>
+        <ul>
+          <li><b>Master 2 Télécommunications et Réseaux Informatiques</b>, UCAO, 2012. Mémoire : sécurisation d'un VPN IPSec par authentification forte.</li>
+          <li><b>Licence professionnelle Génie Électrique et Informatique</b>, option Réseaux et Télécoms, UCAO, 2010.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Formations récentes</h3>
+        <ul>
+          <li>Cisco : Network Technician Career Path (2026), Networking Devices and Initial Configuration, IoT</li>
+          <li>Fortinet : FortiGate 7.6 Operator, Threat Landscape 3.0 (2025)</li>
+          <li>AWS Security Fundamentals, 2e édition (2025)</li>
+          <li>Google AI Essentials (2026)</li>
+        </ul>
+        <div class="lang"><span class="chip">Français · C2</span><span class="chip">Anglais · B1</span><span class="chip">Fon · courant</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact dark">
+  <div class="wrap contact-grid">
+    <div style="display:grid;gap:16px">
+      <p class="eyebrow">Contact</p>
+      <h2>Un réseau à sécuriser, un site à déménager, une équipe à former ?</h2>
+      <p class="muted" style="max-width:52ch">Je réponds aux demandes de missions, d'audits et de collaborations, au Bénin et à distance. Pour un devis d'entreprise, passez par TechnoTrade Alliance.</p>
+      <div class="cta" style="margin-top:6px">
+        <a class="btn btn-gold" href="https://technotrade-alliance.com" target="_blank" rel="noopener">Demander un devis ↗</a>
+        <a class="btn btn-line" href="https://wa.me/2290143743925" target="_blank" rel="noopener">Écrire sur WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="channels">
+      <div class="channel"><span>E-mail</span><b>contact@technotrade-alliance.com</b></div>
+      <div class="channel"><span>Téléphone et WhatsApp</span><a href="https://wa.me/2290143743925" target="_blank" rel="noopener">+229 01 43 74 39 25 ↗</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 TechnoTrade Alliance · Bénin</span>
+    <a href="https://technotrade-alliance.com" target="_blank" rel="noopener">technotrade-alliance.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
