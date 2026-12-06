@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="assets/favicon.png">
 <title>Ingénieur Réseaux et Systèmes au Bénin · TechnoTrade Alliance</title>
-<meta name="description" content="Ingénieur Réseaux et Systèmes au Bénin : infrastructures IT multisites, cybersécurité, salles serveurs. Fondateur de TechnoTrade Alliance.">
+<meta name="description" content="Ingénieur Réseaux et Systèmes au Bénin : infrastructures IT multisites, cybersécurité, tests d'intrusion, salles serveurs. Fondateur de TechnoTrade Alliance.">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://portfolio.technotrade-alliance.com/">
 <meta name="theme-color" content="#0A1E4F">
@@ -296,7 +296,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="services">
       <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
         <h3>Sécuriser votre réseau</h3>
-        <p>Audit, configuration de pare-feu, segmentation en VLAN, accès à distance par VPN.</p>
+        <p>Audit, test d'intrusion autorisé par convention signée, configuration de pare-feu, segmentation en VLAN, accès à distance par VPN.</p>
         <p class="proof">FortiGate, Cisco · certifié Fortinet</p></article>
       <article class="svc"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01"/></svg></span>
         <h3>Créer ou déménager une salle serveurs</h3>
@@ -357,9 +357,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <p>Le site vitrine de l'entreprise, de l'achat du domaine à la mise en production.</p>
         <ul>
           <li>Hébergement Netlify et formulaire de demande de devis</li>
-          <li>DNS chez Cloudflare, HTTPS, DNSSEC activé</li>
+          <li>DNS chez Cloudflare, HTTPS, DNSSEC et enregistrements CAA</li>
           <li>En-têtes de sécurité stricts, politique de contenu (CSP) sans script en ligne, fichier security.txt</li>
-          <li>Scanné chaque mois par le banc de scan ci-dessous</li>
+          <li>Scanné chaque mois par le banc de scan ci-dessous, et testé en intrusion le 3 décembre 2026 : aucune faille exploitable</li>
           <li>Redirection des e-mails du domaine (Cloudflare Email Routing)</li>
           <li>Référencement local, page 404 et version mobile soignées</li>
         </ul>
@@ -374,10 +374,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <li>Stock avec alertes, carnet de dettes avec relances WhatsApp, bilan par jour, semaine ou mois avec marge</li>
           <li>Travail sans réseau : données gardées sur le téléphone, synchronisées au retour de la connexion</li>
           <li>Rôles propriétaire et vendeur, codes PIN chiffrés, droits vérifiés côté serveur</li>
+          <li>Test d'intrusion, première phase terminée le 4 décembre 2026 : 3 failles trouvées, 3 corrigées</li>
           <li><a href="https://app.technotrade-alliance.com/confidentialite" target="_blank" rel="noopener" style="color:var(--blue-soft)">Politique de confidentialité publiée ↗</a> : données gardées, droits des utilisateurs, suppression du compte</li>
         </ul>
         <div class="tags"><span class="tag">React</span><span class="tag">Application installable (PWA)</span><span class="tag">IndexedDB</span><span class="tag">Supabase</span><span class="tag">Vercel</span><span class="tag">Brevo</span><span class="tag">FedaPay</span><span class="tag">Cloudflare</span></div>
         <a class="link" href="https://akwe.technotrade-alliance.com" target="_blank" rel="noopener">Rejoindre l'essai pilote ↗</a>
+      </article>
+      <article class="work">
+        <p class="kind">Cybersécurité · tests d'intrusion</p>
+        <h3>Tester d'abord nos propres outils</h3>
+        <p>Avant de proposer des tests d'intrusion aux entreprises, je les ai menés sur le site et sur l'application de TechnoTrade Alliance, avec la même méthode et une convention d'autorisation signée, comme pour un client.</p>
+        <ul>
+          <li>Site vitrine, 3 décembre 2026 : test externe et non destructif, aucune faille exploitable. Six points mineurs ou informatifs relevés : quatre corrigés et contrôlés à nouveau, deux suivis</li>
+          <li>Akwe, première phase sur une copie de test, terminée le 4 décembre 2026 : séparation des boutiques, droits des vendeurs, fonctions serveur, montants et paiement contrôlés ; une faille élevée, une moyenne et une faible, toutes corrigées et vérifiées sur la version en ligne</li>
+          <li>Chaque constat classé par gravité, accompagné de sa correction, puis vérifié à nouveau une fois corrigé</li>
+          <li>Une seconde phase, sur la version en ligne d'Akwe, suivra</li>
+        </ul>
+        <p>Des tests internes, pas un audit par un cabinet extérieur. Le détail des failles n'est pas publié.</p>
+        <div class="tags"><span class="tag">Test externe (boîte noire)</span><span class="tag">OWASP</span><span class="tag">Contrôle des droits</span><span class="tag">Supabase</span><span class="tag">DNSSEC et CAA</span></div>
+        <a class="link" href="https://technotrade-alliance.com/cybersecurite.html#nos-tests" target="_blank" rel="noopener">Voir les résultats publiés ↗</a>
       </article>
       <article class="work">
         <p class="kind">Édition · 4 guides publiés</p>
@@ -526,7 +541,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="skillset">
         <h3>Maîtrise opérationnelle <span class="lvl" aria-label="niveau 2 sur 3"><i class="on"></i><i class="on"></i><i></i></span></h3>
         <div class="chips">
-          <span class="chip">Linux (Ubuntu Server)</span><span class="chip">Kali Linux</span><span class="chip">VMware</span><span class="chip">Hyper-V</span><span class="chip">Tests d'intrusion (labo)</span><span class="chip">Sysmon</span><span class="chip">SIEM</span><span class="chip">Docker</span><span class="chip">VPS DigitalOcean</span><span class="chip">Nuclei</span><span class="chip">n8n</span><span class="chip">OSPF</span><span class="chip">Cisco ASA</span><span class="chip">SQL Server</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Netlify</span><span class="chip">Cloudflare DNS</span><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Vercel</span>
+          <span class="chip">Linux (Ubuntu Server)</span><span class="chip">Kali Linux</span><span class="chip">VMware</span><span class="chip">Hyper-V</span><span class="chip">Tests d'intrusion web</span><span class="chip">Burp Suite</span><span class="chip">Sysmon</span><span class="chip">SIEM</span><span class="chip">Docker</span><span class="chip">VPS DigitalOcean</span><span class="chip">Nuclei</span><span class="chip">n8n</span><span class="chip">OSPF</span><span class="chip">Cisco ASA</span><span class="chip">SQL Server</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Netlify</span><span class="chip">Cloudflare DNS</span><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Vercel</span>
         </div>
       </div>
       <div class="skillset">
@@ -583,7 +598,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap contact-grid">
     <div style="display:grid;gap:16px">
       <p class="eyebrow">Contact</p>
-      <h2>Un réseau à sécuriser, un site à déménager, une équipe à former ?</h2>
+      <h2>Un réseau à sécuriser, une application à tester, une équipe à former ?</h2>
       <p class="muted" style="max-width:52ch">Je réponds aux demandes de missions, d'audits et de collaborations, au Bénin et à distance. Pour un devis d'entreprise, passez par TechnoTrade Alliance.</p>
       <div class="cta" style="margin-top:6px">
         <a class="btn btn-gold" href="https://technotrade-alliance.com/#devis" target="_blank" rel="noopener">Demander un devis ↗</a>
