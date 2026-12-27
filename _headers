@@ -1,5 +1,5 @@
 # En-têtes de sécurité HTTP du portfolio (appliqués par Netlify à toutes les pages)
-# 02/12/2026 : alignés sur technotrade-alliance.com. Le portfolio n'a aucun script : script-src 'none'.
+# 27/12/2026 : le portfolio a ses propres scripts (effets de la page), servis par lui-même : script-src 'self'. Aucun script extérieur ni en ligne.
 # Polices hébergées sur le portfolio (assets/fonts), plus d'appel à Google Fonts.
 /*
   X-Content-Type-Options: nosniff
@@ -9,7 +9,7 @@
   X-Permitted-Cross-Domain-Policies: none
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-site
-  Content-Security-Policy: default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
 
 # Page Profil / CV : accessible par lien direct uniquement, jamais dans les moteurs de recherche
 /profil.html
