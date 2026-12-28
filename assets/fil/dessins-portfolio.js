@@ -1,5 +1,5 @@
 // Portfolio : les dessins du fil, un par mur. Mêmes règles que dessins.js.
-import { SOL, FIN, trait, poser, rond, cadre, decouper } from './dessins.js?v=20261231c';
+import { SOL, FIN, trait, poser, rond, cadre, decouper } from './dessins.js?v=20261231d';
 
 const PI = Math.PI;
 const ondes = (pose, x, y, rayons, vers = 0, e = .8) => { for (const r of rayons) pose(rond(x, y, r, vers + PI * .28, -PI * .56), e, .35); };
