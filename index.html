@@ -8,7 +8,7 @@
 <meta name="description" content="Ingénieur Réseaux et Systèmes au Bénin : infrastructures IT multisites, cybersécurité, tests d'intrusion, salles serveurs. Fondateur de TechnoTrade Alliance.">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://portfolio.technotrade-alliance.com/">
-<meta name="theme-color" content="#04142E">
+<meta name="theme-color" content="#0a1526">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="TechnoTrade Alliance">
@@ -20,95 +20,104 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ingénieur Réseaux et Systèmes au Bénin : je conçois, sécurise et fais tourner des infrastructures IT multisites.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261230a">
-<link rel="stylesheet" href="assets/accueil/style.css?v=20261230a">
-<link rel="stylesheet" href="assets/metier/style.css?v=20261230a">
-<link rel="stylesheet" href="assets/portfolio.css?v=20261230a">
-<script src="assets/js-flag.js?v=20261230a"></script>
+<link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="assets/fil/mur.js?v=20261231a">
+<link rel="modulepreload" href="assets/fil/dessins-portfolio.js?v=20261231a">
+<link rel="stylesheet" href="assets/fil/style.css?v=20261231a">
+<link rel="stylesheet" href="assets/fil/portfolio.css?v=20261231a">
+<script src="assets/js-flag.js?v=20261231a"></script>
+<script src="assets/fil/drapeau.js?v=20261231a"></script>
 </head>
 <body>
-<a class="skip" href="#main">Aller au contenu</a>
-<div class="origine"><header class="nav" id="nav">
-  <div class="nav__inner">
-    <a class="logo" href="#top" aria-label="Le fondateur de TechnoTrade Alliance, haut de page">
-      <span class="logo__mark" aria-hidden="true"><img src="assets/logo-emblem.webp" alt="" width="240" height="240"></span>
-      <span class="logo__text" aria-hidden="true"><span class="logo__name">Techno<b>Trade</b></span><span class="logo__sub">Alliance</span></span>
-    </a>
-    <nav class="nav__links" aria-label="Sections"><a href="#services">Services</a><a href="#projet">Projet phare</a><a href="#realisations">Réalisations</a><a href="#labo">Code</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a></nav>
-    <a class="btn nav__cta" href="#contact"><span class="btn__roll"><span>Me contacter</span><span aria-hidden="true">Me contacter</span></span></a>
-    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-  </div>
+<a class="skip" href="#bref">Aller au contenu après l’animation</a>
+<header class="tete mural" data-g="c" data-d="c">
+  <a class="lo" href="#top" aria-label="Le fondateur de TechnoTrade Alliance, haut de page"><i class="globe"><img src="assets/logo-emblem.webp" alt="" width="46" height="46"><canvas aria-hidden="true"></canvas></i><span>Techno<b>Trade</b><span class="al">ALLIANCE</span></span></a>
+  <nav aria-label="Sections"><a href="#services">Services</a><a href="#projet">Projet phare</a><a href="#realisations">Réalisations</a><a href="#labo">Code</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a></nav>
+  <a class="devis-tete" href="#contact">Me contacter</a>
+  <button class="burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
-<div class="menu" id="menu" aria-hidden="true">
-  <nav class="menu__links" aria-label="Menu mobile"><a href="#bref"><span>01</span>En bref</a><a href="#services"><span>02</span>Services</a><a href="#projet"><span>03</span>Projet phare</a><a href="#realisations"><span>04</span>Réalisations</a><a href="#labo"><span>05</span>Code</a><a href="#parcours"><span>06</span>Parcours</a><a href="#competences"><span>07</span>Compétences</a><a href="#certifications"><span>08</span>Certifications</a><a href="#contact"><span>09</span>Me contacter</a></nav>
-</div></div>
-<nav class="reperes" aria-label="Repères dans la page"></nav>
+<dialog id="menu" aria-label="Menu">
+  <button type="button">Fermer</button>
+  <nav aria-label="Menu mobile"><a href="#bref">En bref</a><a href="#services">Services</a><a href="#projet">Projet phare</a><a href="#realisations">Réalisations</a><a href="#labo">Code</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a><a href="#contact">Me contacter</a></nav>
+</dialog>
+
 <main id="main" tabindex="-1">
-<div class="stage" id="top" data-nom="Accueil">
-  <div class="sky"><div><canvas id="constellation" aria-hidden="true"></canvas></div></div>
-  <div class="origine"><section class="hero" data-scene="network" data-dark data-circuit=".6" data-x=".775" data-y=".52" data-scale=".35" data-my=".25" data-mscale=".36" data-malpha="1" data-par=".12">
-    <div class="wrap hero__inner">
-      <p class="label chemin hero__fade" style="--d:0ms">Ingénieur Réseaux et Systèmes · Bénin</p>
-      <h1 class="hero__title" aria-label="Je conçois, sécurise et fais tourner des infrastructures IT multisites."><span class="hero__line" aria-hidden="true" style="--i:0"><span class="hero__line-in">Je conçois, sécurise</span></span><span class="hero__line" aria-hidden="true" style="--i:1"><span class="hero__line-in">et fais tourner</span></span><span class="hero__line" aria-hidden="true" style="--i:2"><span class="hero__line-in">des infrastructures</span></span><span class="hero__line" aria-hidden="true" style="--i:3"><span class="hero__line-in">IT multisites.</span></span></h1>
-      <p class="hero__body hero__fade" style="--d:420ms">Près de 10 ans d’expérience sur le terrain, dans l’agro-industrie et la logistique. Aujourd’hui responsable de l’informatique de 18 sites dans une société agro-industrielle, et fondateur de TechnoTrade Alliance, où je mets cette expérience au service des entreprises et des particuliers.</p>
-      <div class="hero__actions hero__fade" style="--d:540ms"><a class="btn" href="#contact"><span class="btn__roll"><span>Discuter d’un projet</span><span aria-hidden="true">Discuter d’un projet</span></span></a><a class="ghost" href="#services">Voir ce que je propose</a></div>
-      <nav class="sommaire hero__fade" style="--d:680ms" aria-label="Dans cette page"><a href="#projet">Le projet phare</a><a href="#realisations">Les réalisations</a><a href="#parcours">Le parcours</a><a href="#certifications">Les certifications</a></nav>
+<div class="murs quatre" id="top" data-suite="accueil" data-entree>
+  <div class="fixe"><canvas aria-hidden="true"></canvas>
+    <div class="piste">
+      <section class="long" data-mur="#9fc3e3" style="--mur:#bcd5ea">
+        <h1>Je conçois, sécurise et fais tourner des infrastructures IT multisites.</h1>
+        <p>Ingénieur Réseaux et Systèmes au Bénin, responsable de l’informatique de 18&nbsp;sites et fondateur de TechnoTrade Alliance.</p>
+        <div class="ac"><a class="bt" href="#contact">Discuter d’un projet</a><a class="ln" href="#services">Voir ce que je propose</a></div>
+      </section>
+      <section class="s" data-mur="#0e2040" style="--mur:#0a1526">
+        <h2>Une usine migrée en un seul week-end</h2>
+        <p>Fibre, routeurs, commutateurs, serveurs&nbsp;: tout est passé dans une nouvelle salle serveurs.</p>
+        <p class="px">Une demi-journée d’interruption de service</p>
+        <a class="ln" href="#projet">Voir le projet phare</a>
+      </section>
+      <section class="s" data-mur="#1f4a9e" style="--mur:#1f4a9e">
+        <h2>J’attaque en laboratoire pour mieux défendre</h2>
+        <p>Un domaine Windows, une machine attaquante isolée, un pare-feu entre les deux. Chaque attaque est jouée, détectée, puis neutralisée.</p>
+        <a class="ln" href="#labo-ad">Voir le laboratoire</a>
+      </section>
+      <section class="s" data-mur="#0e2040" style="--mur:#0a1526">
+        <h2>Relier des sites distants, dès les premiers stages</h2>
+        <p>Antennes, fibre optique, VPN&nbsp;: une vingtaine de sites à La Poste du Bénin, puis les liaisons de Bénin Télécoms.</p>
+        <a class="ln" href="#parcours">Voir le parcours</a>
+      </section>
     </div>
-  </section></div>
+  </div>
 </div>
 
-<section class="bande jour" id="bref" data-nom="En bref" data-passage="horizon" style="--suite:linear-gradient(#fff,#BFE0F8 14%,#4E9FE0 36%,#0D3A74 68%,#04142E)"><div class="in">
-  <h2>En bref</h2>
-  <ul class="chiffres"><li><strong>~10 ans</strong><span>d’administration d’infrastructures IT</span></li><li><strong>18 sites</strong><span>sous ma responsabilité : 2 usines et 16 boutiques</span></li><li><strong>½ journée</strong><span>d’interruption pour migrer une salle serveurs en un week-end</span></li><li><strong>20 à 30</strong><span>incidents et demandes traités chaque mois</span></li></ul>
-  <dl class="fiche"><div><dt>Basé à</dt><dd>Bénin, mobile à l’international</dd></div><div><dt>Spécialités</dt><dd>Réseaux Cisco, pare-feu FortiGate, Windows Server</dd></div><div><dt>Diplôme</dt><dd>Master 2 Télécoms et Réseaux (UCAO)</dd></div><div><dt>Certifié</dt><dd>Fortinet FCA et FCF, Google Cybersecurity</dd></div><div><dt>Langues</dt><dd>Français, anglais (B1), fon</dd></div></dl>
-</div></section>
-
-<section class="bande" id="services" data-nom="Services" data-passage="cristal" style="--suite:linear-gradient(#04142E,#0D3A74 36%,#5AA8E4 70%,#CBE6FB)"><div class="in">
-  <h2>Ce que je peux faire pour vous</h2>
-  <p class="lead">Les mêmes savoir-faire que j’applique chaque jour sur 18 sites, proposés aux entreprises et aux particuliers via TechnoTrade Alliance.</p>
-  <div class="paire offre">
-    <article class="carte"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M24 6 9 12v12c0 9 6 15 15 19 9-4 15-10 15-19V12z"/><path pathLength="1" d="m17 24.500 5 5L32 19"/></svg><h3>Sécuriser votre réseau</h3><p>Audit, test d’intrusion autorisé par convention signée, configuration de pare-feu, segmentation en VLAN, accès à distance par VPN.</p><p class="preuve-mot">FortiGate, Cisco · certifié Fortinet</p></article>
-    <article class="carte"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M9 7h30v14H9zM9 27h30v14H9z"/><path pathLength="1" d="M15 14h.2M15 34h.2M23 14h10M23 34h10"/></svg><h3>Créer ou déménager une salle serveurs</h3><p>Conception, câblage structuré et fibre, planification de la bascule pour couper le moins possible.</p><p class="preuve-mot">Une migration faite en un week-end</p></article>
-    <article class="carte"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M18 23a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM5 41a13 13 0 0 1 26 0"/><path pathLength="1" d="M32 8a8 8 0 0 1 0 15M43 41a13 13 0 0 0-8-12"/></svg><h3>Gérer vos utilisateurs et serveurs</h3><p>Windows Server, Active Directory, stratégies de groupe, Microsoft 365, sauvegardes.</p><p class="preuve-mot">Environ 30 utilisateurs gérés au quotidien</p></article>
-    <article class="carte"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M6 9h36v24H6z"/><path pathLength="1" d="M15 41h18M24 33v8M15 21l6 5 12-10"/></svg><h3>Former et accompagner vos équipes</h3><p>Prise en main des outils, bons réflexes de sécurité, support à distance.</p><p class="preuve-mot">Personnel de 2 usines et 16 points de vente formé</p></article>
+<div class="corps">
+<section class="bref" id="bref">
+  <div class="mur-cadre"><div class="pendu"><div class="rapport badge"><dl><div><dt>Basé à</dt><dd>Bénin, mobile à l’international</dd></div><div><dt>Spécialités</dt><dd>Réseaux Cisco, pare-feu FortiGate, Windows Server</dd></div><div><dt>Diplôme</dt><dd>Master 2 Télécoms et Réseaux (UCAO)</dd></div><div><dt>Certifié</dt><dd>Fortinet FCA et FCF, Google Cybersecurity</dd></div><div><dt>Langues</dt><dd>Français, anglais (B1), fon</dd></div></dl></div></div></div>
+  <div><h2>En bref</h2>
+  <ul class="chiffres"><li><strong>10 ans</strong><span>ou presque, d’administration d’infrastructures IT</span></li><li><strong>18 sites</strong><span>sous ma responsabilité&nbsp;: 2 usines et 16 boutiques</span></li><li><strong>½ journée</strong><span>d’interruption pour migrer une salle serveurs en un week-end</span></li><li><strong>20 à 30</strong><span>incidents et demandes traités chaque mois</span></li></ul></div>
+</section>
+<section class="offre" id="services">
+  <div class="tx"><h2>Ce que je peux faire pour vous</h2><p>Les mêmes savoir-faire que j’applique chaque jour sur 18 sites, proposés aux entreprises et aux particuliers via TechnoTrade Alliance.</p></div>
+  <ul class="appareils">
+    <li data-dessin="pare-feu"><h3>Sécuriser votre réseau</h3><p>Audit, test d’intrusion autorisé par convention signée, configuration de pare-feu, segmentation en VLAN, accès à distance par VPN.</p><p class="fait">FortiGate, Cisco, certifié Fortinet</p></li>
+    <li data-dessin="serveur"><h3>Créer ou déménager une salle serveurs</h3><p>Conception, câblage structuré et fibre, planification de la bascule pour couper le moins possible.</p><p class="fait">Une migration faite en un week-end</p></li>
+    <li data-dessin="comptes"><h3>Gérer vos utilisateurs et serveurs</h3><p>Windows Server, Active Directory, stratégies de groupe, Microsoft 365, sauvegardes.</p><p class="fait">Environ 30 utilisateurs gérés au quotidien</p></li>
+    <li data-dessin="formation"><h3>Former et accompagner vos équipes</h3><p>Prise en main des outils, bons réflexes de sécurité, support à distance.</p><p class="fait">Personnel de 2 usines et 16 points de vente formé</p></li>
+  </ul>
+  <div class="ac"><a class="bt" href="https://technotrade-alliance.com/#devis" target="_blank" rel="noopener">Demander un devis</a><p><a href="https://technotrade-alliance.com/?besoin=diagnostic#devis" target="_blank" rel="noopener">Diagnostic de 2 heures offert</a> aux entreprises.</p></div>
+</section>
+<section class="projet large" id="projet">
+  <h2>Deux nouvelles salles serveurs, une migration en un seul week-end</h2>
+  <p class="chapo">Deux usines agro-industrielles en production avaient besoin de salles serveurs neuves. L’enjeu&nbsp;: déplacer tout le réseau sans arrêter la production.</p>
+  <figure class="bascule" aria-label="La bascule d’une salle à l’autre">
+    <div class="salles"><p><span>Ancienne salle</span><span>Nouvelle salle</span></p></div>
+    <div><p class="etat" aria-live="polite"></p><small>Schéma simplifié</small></div>
+    <div class="commande"><div class="jours"><input type="range" min="0" max="5" step="1" value="0" aria-label="Avancement de la bascule"></div><p class="bornes"><span>Avant</span><span>Remise en service</span></p></div>
+  </figure>
+  <ol class="temps"><li><h3>Concevoir</h3><p>Pilotage de la conception et de la construction des deux nouvelles salles serveurs.</p></li><li><h3>Planifier</h3><p>Préparation du transfert de l’ensemble des équipements&nbsp;: panneaux de brassage optiques, routeurs, commutateurs et serveurs.</p></li><li><h3>Basculer</h3><p>Migration de la première usine réalisée en un seul week-end, puis remise en service et contrôle.</p></li></ol>
+  <p class="resultat">Résultat&nbsp;: une <span class="uni">demi-journée</span> d’interruption de service seulement pour tout le transfert de l’usine.</p>
+  <p class="outils">Conception de salle serveurs, fibre optique, Cisco, FortiGate, gestion de projet</p>
+</section>
+<section class="realisations" id="realisations">
+  <div class="tx"><h2>Ce que j’ai construit avec TechnoTrade Alliance</h2><p>Des projets conçus, mis en ligne et maintenus de bout en bout.</p></div>
+  <div class="travaux">
+    <details class="travail"><summary><h3>technotrade-alliance.com</h3><p class="det">Le site vitrine de l’entreprise, de l’achat du domaine à la mise en production.</p><span class="genre">Site web, en ligne</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Hébergement Netlify et formulaire de demande de devis</li><li>DNS chez Cloudflare, HTTPS, DNSSEC et enregistrements CAA</li><li>En-têtes de sécurité stricts, politique de contenu (CSP) sans script en ligne, fichier security.txt</li><li>Scanné chaque mois par le banc de scan ci-dessous, et testé en intrusion le 3 décembre 2026&nbsp;: aucune faille exploitable</li><li>Redirection des e-mails du domaine (Cloudflare Email Routing)</li><li>Référencement local, page 404 et version mobile soignées</li></ul><p class="ac"><a class="bt" href="https://technotrade-alliance.com" target="_blank" rel="noopener">Visiter le site</a></p></div></details>
+    <details class="travail"><summary><h3>Akwe</h3><p class="det">La caisse, le stock et le carnet de dettes des commerçants, même sans réseau. Conçue et développée de bout en bout, aujourd’hui en essai pilote auprès de boutiques.</p><span class="genre">Application web, en essai pilote</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Ventes en espèces, à crédit ou par Mobile Money (FedaPay), reçus PDF partagés par WhatsApp ou SMS</li><li>Stock avec alertes, carnet de dettes avec relances WhatsApp, bilan par jour, semaine ou mois avec marge</li><li>Travail sans réseau&nbsp;: données gardées sur le téléphone, synchronisées au retour de la connexion</li><li>Rôles propriétaire et vendeur, codes PIN chiffrés, droits vérifiés côté serveur</li><li>Test d’intrusion, première phase terminée le 4 décembre 2026&nbsp;: 3 failles trouvées, 3 corrigées</li><li><a href="https://app.technotrade-alliance.com/confidentialite" target="_blank" rel="noopener">Politique de confidentialité publiée&nbsp;↗</a>&nbsp;: données gardées, droits des utilisateurs, suppression du compte</li></ul><p class="outils"><b>Outils&nbsp;:</b> React, Application installable (PWA), IndexedDB, Supabase, Vercel, Brevo, FedaPay, Cloudflare</p><p class="ac"><a class="bt" href="https://akwe.technotrade-alliance.com" target="_blank" rel="noopener">Rejoindre l’essai pilote</a></p></div></details>
+    <details class="travail"><summary><h3>Tester d’abord nos propres outils</h3><p class="det">Avant de proposer des tests d’intrusion aux entreprises, je les ai menés sur le site et sur l’application de TechnoTrade Alliance, avec la même méthode et une convention d’autorisation signée, comme pour un client.</p><span class="genre">Cybersécurité, tests d’intrusion</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Site vitrine, 3 décembre 2026&nbsp;: test externe et non destructif, aucune faille exploitable. Six points mineurs ou informatifs relevés&nbsp;: quatre corrigés et contrôlés à nouveau, deux suivis</li><li>Akwe, première phase sur une copie de test, terminée le 4 décembre 2026&nbsp;: séparation des boutiques, droits des vendeurs, fonctions serveur, montants et paiement contrôlés&nbsp;; une faille élevée, une moyenne et une faible, toutes corrigées et vérifiées sur la version en ligne</li><li>Chaque constat classé par gravité, accompagné de sa correction, puis vérifié à nouveau une fois corrigé</li><li>Une seconde phase, sur la version en ligne d’Akwe, suivra</li></ul><p>Des tests internes, pas un audit par un cabinet extérieur. Le détail des failles n’est pas publié.</p><p class="outils"><b>Outils&nbsp;:</b> Test externe (boîte noire), OWASP, Contrôle des droits, Supabase, DNSSEC et CAA</p><p class="ac"><a class="bt" href="https://technotrade-alliance.com/cybersecurite.html#nos-tests" target="_blank" rel="noopener">Voir les résultats publiés</a></p></div></details>
+    <details class="travail"><summary><h3>256 pages pour apprendre à se protéger</h3><p class="det">Des guides pratiques en français, pensés pour l’Afrique francophone, vendus sur la boutique Chariow de TechnoTrade.</p><span class="genre">Édition, 4 guides publiés</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><div class="livres"><a href="https://itkyfzwk.mychariow.market/prd_jvvusyqp" target="_blank" rel="noopener"><strong>Débuter en réseaux et cybersécurité depuis l’Afrique</strong><span>Feuille de route sur 12 mois · 58 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_jgsu0p6f" target="_blank" rel="noopener"><strong>Kit cybersécurité pour PME</strong><span>Checklist 40 points, 6 modèles · 78 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_c3sexlhd" target="_blank" rel="noopener"><strong>Sécuriser WhatsApp, Mobile Money et Facebook</strong><span>15 réglages en 30 minutes · 58 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_wbqgt01r" target="_blank" rel="noopener"><strong>Des visuels et des vidéos qui vendent</strong><span>10 ateliers Canva et CapCut · 62 pages</span></a></div></div></details>
+    <details class="travail" id="labo-ad"><summary><h3>Cycle d’attaque et de défense sur Active Directory</h3><p class="det">Un laboratoire isolé monté de bout en bout pour pratiquer l’attaque, la détection et le durcissement d’un domaine Windows, puis transposer ces réflexes à la sécurisation des réseaux clients.</p><span class="genre">Laboratoire, attaque et défense</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Domaine Active Directory (Windows Server 2022) segmenté par pare-feu pfSense en zones «&nbsp;corp&nbsp;» et «&nbsp;rouge&nbsp;», avec une machine attaquante Kali isolée</li><li>Attaques jouées puis neutralisées&nbsp;: Kerberoasting, AS-REP Roasting, compte à privilèges excessif, partage de fichiers trop ouvert</li><li>Détection côté défense&nbsp;: journaux Windows et Sysmon, règles SIEM sur les tickets Kerberos faibles (RC4) et les élévations de droits</li><li>Durcissement&nbsp;: chiffrement AES et mots de passe longs, cloisonnement des comptes d’administration, politique inter-zones type FortiGate</li><li>Chaque attaque reliée à sa détection et à sa remédiation, cartographiée sur MITRE ATT&amp;CK, la cyber kill chain et le NIST</li></ul><p class="outils"><b>Outils&nbsp;:</b> Active Directory, Windows Server 2022, pfSense, Kali Linux, Sysmon, SIEM, MITRE ATT&amp;CK</p></div></details>
+    <details class="travail"><summary><h3>Banc d’essai de scan de vulnérabilités</h3><p class="det">D’abord monté en local sous Windows, le banc tourne depuis novembre 2026 sur un VPS dans le cloud. Il sert à la surveillance de sécurité de TechnoTrade, appliquée d’abord à ses propres sites.</p><span class="genre">Laboratoire, cybersécurité</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Serveur Ubuntu chez DigitalOcean, durci&nbsp;: connexion par clé uniquement, fail2ban, pare-feu local et pare-feu cloud</li><li>Scan de vulnérabilités avec Nuclei dans un conteneur Docker, externe et non intrusif, sur des cibles autorisées par écrit uniquement</li><li>Scan mensuel planifié (cron) par un script Bash, avec contrôle direct des certificats (émetteur, noms, expiration)</li><li>Résultats envoyés à n8n, qui prépare le rapport par e-mail et alerte en cas d’erreur</li></ul><p class="outils"><b>Outils&nbsp;:</b> DigitalOcean, Ubuntu, Docker, Nuclei, n8n, cron, Bash, OpenSSL</p></div></details>
   </div>
-  <p class="row suite"><a class="btn" href="https://technotrade-alliance.com/#devis" target="_blank" rel="noopener">Demander un devis ↗</a><span><a class="txt" href="https://technotrade-alliance.com/?besoin=diagnostic#devis" target="_blank" rel="noopener">Diagnostic de 2 heures offert</a> aux entreprises.</span></p>
-</div></section>
-
-<section class="bande bleu" id="projet" data-nom="Projet phare" data-passage="circuit" style="--suite:linear-gradient(#CBE6FB,#5AA8E4 30%,#0D3A74 66%,#04142E)"><div class="in">
-  <div class="accord large"><div><h2>Deux nouvelles salles serveurs, une migration en un seul week-end</h2>
-  <h3>Deux usines agro-industrielles en production</h3>
-  <p class="lead">Deux usines avaient besoin de salles serveurs neuves. L’enjeu : déplacer tout le réseau sans arrêter la production.</p>
-  <ul class="outils"><li>Conception de salle serveurs</li><li>Fibre optique</li><li>Cisco</li><li>FortiGate</li><li>Gestion de projet</li></ul></div>
-  <figure class="bascule"><svg viewBox="0 0 640 470" role="img" aria-label="Schéma simplifié : la fibre, les routeurs, les commutateurs et les serveurs passent de l’ancienne salle à la nouvelle, puis tout est remis en service.">
-      <g class="baie"><rect x="14" y="58" width="250" height="330" rx="16"/><path d="M34 126h210M34 206h210M34 286h210M34 366h210"/></g><g class="baie neuve"><rect x="376" y="58" width="250" height="330" rx="16"/><path d="M396 126h210M396 206h210M396 286h210M396 366h210"/></g>
-      <text class="titre" x="139" y="36">Ancienne salle</text><text class="titre" x="501" y="36">Nouvelle salle</text>
-      <path class="route" pathLength="1" d="M276 222h88m-20-16 20 16-20 16"/>
-      <path class="cable" pathLength="1" d="M501 388v32q0 16-16 16H330"/><text class="usine" x="306" y="444">L’usine repart</text>
-      <g class="unite" style="--i:0" transform="translate(390 72)"><g><rect width="222" height="54" rx="9"/><path class="face" d="M16 20h8v14h-8zM32 20h8v14h-8zM48 20h6v14h-6"/><circle cx="209" cy="27" r="5"/><text x="63" y="34">Fibre</text></g></g><g class="unite" style="--i:1" transform="translate(390 152)"><g><rect width="222" height="54" rx="9"/><path class="face" d="M18 27h34M44 19l8 8-8 8M26 19l-8 8 8 8"/><circle cx="209" cy="27" r="5"/><text x="63" y="34">Routeurs</text></g></g><g class="unite" style="--i:2" transform="translate(390 232)"><g><rect width="222" height="54" rx="9"/><path class="face" d="M16 18h8v8h-8zM30 18h8v8h-8zM44 18h8v8h-8zM16 31h8v8h-8zM30 31h8v8h-8zM44 31h8v8h-8z"/><circle cx="209" cy="27" r="5"/><text x="63" y="34">Commutateurs</text></g></g><g class="unite" style="--i:3" transform="translate(390 312)"><g><rect width="222" height="54" rx="9"/><path class="face" d="M16 17h36v8H16zM16 30h36v8H16z"/><circle cx="209" cy="27" r="5"/><text x="63" y="34">Serveurs</text></g></g>
-    </svg><figcaption>Schéma simplifié</figcaption></figure></div>
-  <ol class="trajet"><li><b>1</b><h3>Concevoir</h3><p>Pilotage de la conception et de la construction des deux nouvelles salles serveurs.</p></li><li><b>2</b><h3>Planifier</h3><p>Préparation du transfert de l’ensemble des équipements : panneaux de brassage optiques, routeurs, commutateurs et serveurs.</p></li><li><b>3</b><h3>Basculer</h3><p>Migration de la première usine réalisée en un seul week-end, puis remise en service et contrôle.</p></li></ol>
-  <p class="resultat"><strong>½ journée</strong><span><b>Résultat :</b> une demi-journée d’interruption de service seulement pour tout le transfert de l’usine.</span></p>
-</div></section>
-
-<section class="bande" id="realisations" data-nom="Réalisations" data-passage="etoiles" style="--suite:linear-gradient(#04142E,#0D3A74 34%,#4E9FE0 66%,#BFE0F8 86%,#fff)"><div class="in">
-  <h2>Ce que j’ai construit avec TechnoTrade Alliance</h2>
-  <p class="lead">Des projets conçus, mis en ligne et maintenus de bout en bout.</p>
-  <div class="oeuvres">
-    <article class="carte oeuvre"><div><p class="genre">Site web · en ligne</p><h3>technotrade-alliance.com</h3><p>Le site vitrine de l’entreprise, de l’achat du domaine à la mise en production.</p><p class="voir"><a class="btn" href="https://technotrade-alliance.com" target="_blank" rel="noopener">Visiter le site ↗</a></p></div><div><ul><li>Hébergement Netlify et formulaire de demande de devis</li><li>DNS chez Cloudflare, HTTPS, DNSSEC et enregistrements CAA</li><li>En-têtes de sécurité stricts, politique de contenu (CSP) sans script en ligne, fichier security.txt</li><li>Scanné chaque mois par le banc de scan ci-dessous, et testé en intrusion le 3 décembre 2026 : aucune faille exploitable</li><li>Redirection des e-mails du domaine (Cloudflare Email Routing)</li><li>Référencement local, page 404 et version mobile soignées</li></ul></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Application web · en essai pilote</p><h3>Akwe</h3><p>La caisse, le stock et le carnet de dettes des commerçants, même sans réseau. Conçue et développée de bout en bout, aujourd’hui en essai pilote auprès de boutiques.</p><p class="voir"><a class="btn" href="https://akwe.technotrade-alliance.com" target="_blank" rel="noopener">Rejoindre l’essai pilote ↗</a></p></div><div><ul><li>Ventes en espèces, à crédit ou par Mobile Money (FedaPay), reçus PDF partagés par WhatsApp ou SMS</li><li>Stock avec alertes, carnet de dettes avec relances WhatsApp, bilan par jour, semaine ou mois avec marge</li><li>Travail sans réseau : données gardées sur le téléphone, synchronisées au retour de la connexion</li><li>Rôles propriétaire et vendeur, codes PIN chiffrés, droits vérifiés côté serveur</li><li>Test d’intrusion, première phase terminée le 4 décembre 2026 : 3 failles trouvées, 3 corrigées</li><li><a href="https://app.technotrade-alliance.com/confidentialite" target="_blank" rel="noopener">Politique de confidentialité publiée ↗</a> : données gardées, droits des utilisateurs, suppression du compte</li></ul><ul class="outils"><li>React</li><li>Application installable (PWA)</li><li>IndexedDB</li><li>Supabase</li><li>Vercel</li><li>Brevo</li><li>FedaPay</li><li>Cloudflare</li></ul></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Cybersécurité · tests d’intrusion</p><h3>Tester d’abord nos propres outils</h3><p>Avant de proposer des tests d’intrusion aux entreprises, je les ai menés sur le site et sur l’application de TechnoTrade Alliance, avec la même méthode et une convention d’autorisation signée, comme pour un client.</p><p class="voir"><a class="btn" href="https://technotrade-alliance.com/cybersecurite.html#nos-tests" target="_blank" rel="noopener">Voir les résultats publiés ↗</a></p></div><div><ul><li>Site vitrine, 3 décembre 2026 : test externe et non destructif, aucune faille exploitable. Six points mineurs ou informatifs relevés : quatre corrigés et contrôlés à nouveau, deux suivis</li><li>Akwe, première phase sur une copie de test, terminée le 4 décembre 2026 : séparation des boutiques, droits des vendeurs, fonctions serveur, montants et paiement contrôlés ; une faille élevée, une moyenne et une faible, toutes corrigées et vérifiées sur la version en ligne</li><li>Chaque constat classé par gravité, accompagné de sa correction, puis vérifié à nouveau une fois corrigé</li><li>Une seconde phase, sur la version en ligne d’Akwe, suivra</li></ul><p class="nuance">Des tests internes, pas un audit par un cabinet extérieur. Le détail des failles n’est pas publié.</p><ul class="outils"><li>Test externe (boîte noire)</li><li>OWASP</li><li>Contrôle des droits</li><li>Supabase</li><li>DNSSEC et CAA</li></ul></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Édition · 4 guides publiés</p><h3>256 pages pour apprendre à se protéger</h3><p>Des guides pratiques en français, pensés pour l’Afrique francophone, vendus sur la boutique Chariow de TechnoTrade.</p></div><div><div class="livres"><a href="https://itkyfzwk.mychariow.market/prd_jvvusyqp" target="_blank" rel="noopener"><strong>Débuter en réseaux et cybersécurité depuis l’Afrique</strong><span>Feuille de route sur 12 mois · 58 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_jgsu0p6f" target="_blank" rel="noopener"><strong>Kit cybersécurité pour PME</strong><span>Checklist 40 points, 6 modèles · 78 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_c3sexlhd" target="_blank" rel="noopener"><strong>Sécuriser WhatsApp, Mobile Money et Facebook</strong><span>15 réglages en 30 minutes · 58 pages</span></a><a href="https://itkyfzwk.mychariow.market/prd_wbqgt01r" target="_blank" rel="noopener"><strong>Des visuels et des vidéos qui vendent</strong><span>10 ateliers Canva et CapCut · 62 pages</span></a></div></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Laboratoire · red team / blue team</p><h3>Cycle d’attaque et de défense sur Active Directory</h3><p>Un laboratoire isolé monté de bout en bout pour pratiquer l’attaque, la détection et le durcissement d’un domaine Windows, puis transposer ces réflexes à la sécurisation des réseaux clients.</p></div><div><ul><li>Domaine Active Directory (Windows Server 2022) segmenté par pare-feu pfSense en zones « corp » et « rouge », avec une machine attaquante Kali isolée</li><li>Attaques jouées puis neutralisées : Kerberoasting, AS-REP Roasting, compte à privilèges excessif, partage de fichiers trop ouvert</li><li>Détection côté défense : journaux Windows et Sysmon, règles SIEM sur les tickets Kerberos faibles (RC4) et les élévations de droits</li><li>Durcissement : chiffrement AES et mots de passe longs, cloisonnement des comptes d’administration, politique inter-zones type FortiGate</li><li>Chaque attaque reliée à sa détection et à sa remédiation, cartographiée sur MITRE ATT&amp;CK, la cyber kill chain et le NIST</li></ul><ul class="outils"><li>Active Directory</li><li>Windows Server 2022</li><li>pfSense</li><li>Kali Linux</li><li>Sysmon</li><li>SIEM</li><li>MITRE ATT&amp;CK</li></ul></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Laboratoire · cybersécurité</p><h3>Banc d’essai de scan de vulnérabilités</h3><p>D’abord monté en local sous Windows, le banc tourne depuis novembre 2026 sur un VPS dans le cloud. Il sert à la surveillance de sécurité de TechnoTrade, appliquée d’abord à ses propres sites.</p></div><div><ul><li>Serveur Ubuntu chez DigitalOcean, durci : connexion par clé uniquement, fail2ban, pare-feu local et pare-feu cloud</li><li>Scan de vulnérabilités avec Nuclei dans un conteneur Docker, externe et non intrusif, sur des cibles autorisées par écrit uniquement</li><li>Scan mensuel planifié (cron) par un script Bash, avec contrôle direct des certificats (émetteur, noms, expiration)</li><li>Résultats envoyés à n8n, qui prépare le rapport par e-mail et alerte en cas d’erreur</li></ul><ul class="outils"><li>DigitalOcean</li><li>Ubuntu</li><li>Docker</li><li>Nuclei</li><li>n8n</li><li>cron</li><li>Bash</li><li>OpenSSL</li></ul></div></article>
-  </div>
-</div></section>
-
-<section class="bande jour" id="labo" data-nom="Code" data-passage="horizon" style="--suite:linear-gradient(#fff,#BFE0F8 14%,#4E9FE0 36%,#0D3A74 68%,#04142E)"><div class="in atelier">
-  <div><h2>Automatiser la surveillance de sécurité</h2><p class="source">Extrait du script du banc de scan, en production depuis novembre 2026</p></div>
-  <figure class="terminal" aria-label="Extrait du script Bash du scan mensuel"><figcaption><i></i><i></i><i></i>scan-mensuel.sh (extrait)</figcaption><pre tabindex="0"><code><span class="c"># Scan externe et non intrusif des seules cibles autorisées</span>
+</section>
+<section class="atelier" id="labo">
+  <div class="tx"><h2>Automatiser la surveillance de sécurité</h2><p>Extrait du script du banc de scan, en production depuis novembre 2026</p></div>
+  <div class="deux"><figure class="terminal" aria-label="Extrait du script Bash du scan mensuel"><figcaption>scan-mensuel.sh (extrait)</figcaption><pre tabindex="0"><code><span class="c"># Scan externe et non intrusif des seules cibles autorisées</span>
 <span class="k">docker</span> run --rm -v <span class="s">"$DATA:/data"</span> projectdiscovery/nuclei:latest \
   -l /data/cibles.txt \
   -tags <span class="s">ssl,tech,exposure,misconfig,headers</span> \
@@ -122,83 +131,64 @@
       -connect <span class="s">"$HOTE:443"</span> -servername <span class="s">"$HOTE"</span> 2&gt;/dev/null \
     | openssl x509 -noout -issuer -enddate -ext subjectAltName
 <span class="k">done</span></code></pre></figure>
-  <div class="explique"><div><h3>Un scan mensuel prudent, puis un contrôle des certificats</h3><p>Chaque 1<sup>er</sup> du mois à 2 h, le serveur lance un scan externe des sites autorisés par écrit, puis vérifie lui-même le certificat de chacun. Les résultats partent vers n8n, qui prépare le rapport. Un incident de certificat se voit donc des semaines avant l’expiration.</p><p><strong>Résultat :</strong> un rapport chaque mois, sans intervention, et une alerte si le scan échoue.</p></div>
-  <ol><li>Isoler l’outil : Nuclei tourne dans un conteneur <code>docker run --rm</code>, supprimé après usage</li><li>Rester non intrusif : seuls les contrôles <code>ssl</code>, <code>headers</code>, <code>misconfig</code>… ; les tests <code>dos</code>, <code>fuzz</code> et <code>bruteforce</code> sont exclus</li><li>Ménager les sites : une requête par seconde (<code>-rl 1</code>), une seule à la fois</li><li>Contrôler le certificat comme un visiteur : une connexion TLS par site avec <code>openssl</code></li></ol></div>
-</div></section>
-
-<section class="bande" id="parcours" data-nom="Parcours" data-passage="cristal" style="--suite:linear-gradient(#04142E,#0D3A74 36%,#5AA8E4 70%,#CBE6FB)"><div class="in">
+  <div class="explique"><h3>Un scan mensuel prudent, puis un contrôle des certificats</h3><p>Chaque 1<sup>er</sup> du mois à 2 h, le serveur lance un scan externe des sites autorisés par écrit, puis vérifie lui-même le certificat de chacun. Les résultats partent vers n8n, qui prépare le rapport. Un incident de certificat se voit donc des semaines avant l’expiration.</p><p><strong>Résultat&nbsp;:</strong> un rapport chaque mois, sans intervention, et une alerte si le scan échoue.</p><ol><li>Isoler l’outil&nbsp;: Nuclei tourne dans un conteneur <code>docker run --rm</code>, supprimé après usage</li><li>Rester non intrusif&nbsp;: seuls les contrôles <code>ssl</code>, <code>headers</code>, <code>misconfig</code>…&nbsp;; les tests <code>dos</code>, <code>fuzz</code> et <code>bruteforce</code> sont exclus</li><li>Ménager les sites&nbsp;: une requête par seconde (<code>-rl 1</code>), une seule à la fois</li><li>Contrôler le certificat comme un visiteur&nbsp;: une connexion TLS par site avec <code>openssl</code></li></ol></div></div>
+</section>
+<section class="parcours" id="parcours">
   <h2>De la banque à l’agro-industrie</h2>
-  <ol class="ligne">
-    <li class="actuel"><p class="quand">10/2020 – aujourd’hui</p><div><h3>Correspondant IT, responsable informatique régional</h3><p class="lieu">Société agro-industrielle, Bénin · CDI · 2 usines et 16 points de vente</p><ul><li>Déploiement et gestion de l’infrastructure de 2 usines (environ 30 utilisateurs) : FortiGate, Cisco, serveurs, postes</li><li>Active Directory, GPO, DNS et DHCP sur les serveurs Windows des usines</li><li>Support de 16 points de vente connectés en 4G, diagnostic à distance</li><li>Téléphonie IP et contrôle d’accès biométrique en usine</li><li>Sauvegardes, inventaire du parc et formation de tout le personnel aux logiciels métiers</li></ul></div></li>
-    <li><p class="quand">12/2016 – 09/2020</p><div><h3>Statisticien et chargé informatique</h3><p class="lieu">ATRAL, Terminal à conteneurs d’Allada · CDI</p><ul><li>Administration du réseau local du terminal (environ 12 postes et un serveur)</li><li>Tableaux de bord KPI et statistiques d’exploitation pour la direction</li></ul></div></li>
-    <li><p class="quand">10/2015 – 07/2016</p><div><h3>Assistant responsable sécurité (stage)</h3><p class="lieu">BGFIBank Bénin</p><ul><li>Contrôle d’accès physique biométrique et supervision de la vidéosurveillance</li></ul></div></li>
-    <li><p class="quand">01/2014 – 07/2014</p><div><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="lieu">Bénin Télécoms SA</p><ul><li>Interconnexion de sites distants : boucle locale radio, antennes, routeurs et fibre optique</li></ul></div></li>
-    <li><p class="quand">08/2012 – 06/2013</p><div><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="lieu">La Poste du Bénin</p><ul><li>Réseau d’une vingtaine de sites, VPN IPSec entre sites, audits de sécurité</li></ul></div></li>
+  <ol class="pas">
+    <li><h3>Correspondant IT, responsable informatique régional</h3><p class="quand">10/2020 – aujourd’hui</p><p>Société agro-industrielle, Bénin, CDI, 2 usines et 16 points de vente</p><ul class="points"><li>Déploiement et gestion de l’infrastructure de 2 usines (environ 30 utilisateurs)&nbsp;: FortiGate, Cisco, serveurs, postes</li><li>Active Directory, GPO, DNS et DHCP sur les serveurs Windows des usines</li><li>Support de 16 points de vente connectés en 4G, diagnostic à distance</li><li>Téléphonie IP et contrôle d’accès biométrique en usine</li><li>Sauvegardes, inventaire du parc et formation de tout le personnel aux logiciels métiers</li></ul></li>
+    <li><h3>Statisticien et chargé informatique</h3><p class="quand">12/2016 – 09/2020</p><p>ATRAL, Terminal à conteneurs d’Allada, CDI</p><ul class="points"><li>Administration du réseau local du terminal (environ 12 postes et un serveur)</li><li>Tableaux de bord KPI et statistiques d’exploitation pour la direction</li></ul></li>
+    <li><h3>Assistant responsable sécurité (stage)</h3><p class="quand">10/2015 – 07/2016</p><p>BGFIBank Bénin</p><ul class="points"><li>Contrôle d’accès physique biométrique et supervision de la vidéosurveillance</li></ul></li>
+    <li><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="quand">01/2014 – 07/2014</p><p>Bénin Télécoms SA</p><ul class="points"><li>Interconnexion de sites distants&nbsp;: boucle locale radio, antennes, routeurs et fibre optique</li></ul></li>
+    <li><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="quand">08/2012 – 06/2013</p><p>La Poste du Bénin</p><ul class="points"><li>Réseau d’une vingtaine de sites, VPN IPSec entre sites, audits de sécurité</li></ul></li>
   </ol>
-</div></section>
-
-<section class="bande bleu" id="competences" data-nom="Compétences" data-passage="circuit" style="--suite:linear-gradient(#CBE6FB,#5AA8E4 30%,#0D3A74 66%,#04142E)"><div class="in">
+</section>
+<section class="savoir" id="competences">
   <h2>Ce que je maîtrise, et à quel niveau</h2>
-  <div class="niveaux">
-    <article class="carte niveau"><h3>Maîtrise avancée</h3><span class="barres" role="img" aria-label="Niveau 3 sur 3"><i class="on"></i><i class="on"></i><i class="on"></i></span><ul><li>Routage et commutation Cisco</li><li>Pare-feu FortiGate</li><li>VLAN</li><li>VPN IPSec</li><li>LAN / WAN</li><li>TCP/IP</li><li>Windows Server</li><li>Active Directory</li><li>GPO</li><li>DNS / DHCP</li><li>Microsoft 365</li><li>GLPI</li><li>Fibre optique</li><li>VoIP</li><li>Vidéosurveillance</li><li>Contrôle d’accès</li></ul></article>
-    <article class="carte niveau"><h3>Maîtrise opérationnelle</h3><span class="barres" role="img" aria-label="Niveau 2 sur 3"><i class="on"></i><i class="on"></i><i></i></span><ul><li>Linux (Ubuntu Server)</li><li>Kali Linux</li><li>VMware</li><li>Hyper-V</li><li>Tests d’intrusion web</li><li>Burp Suite</li><li>Sysmon</li><li>SIEM</li><li>Docker</li><li>VPS DigitalOcean</li><li>Nuclei</li><li>n8n</li><li>OSPF</li><li>Cisco ASA</li><li>SQL Server</li><li>Python</li><li>SQL</li><li>Netlify</li><li>Cloudflare DNS</li><li>React</li><li>Supabase</li><li>Vercel</li></ul></article>
-    <article class="carte niveau"><h3>En progression</h3><span class="barres" role="img" aria-label="Niveau 1 sur 3"><i class="on"></i><i></i><i></i></span><ul><li>BGP</li><li>SD-WAN</li><li>IDS</li><li>Microsoft Azure</li><li>AWS</li><li>Oracle Database</li></ul></article>
-  </div>
-</div></section>
-
-<section class="bande" id="certifications" data-nom="Certifications" data-passage="etoiles" style="--suite:linear-gradient(#04142E,#0D3A74 34%,#4E9FE0 66%,#BFE0F8 86%,#fff)"><div class="in">
+  <ul class="niveaux">
+    <li><span class="tours" data-tours="3" role="img" aria-label="Niveau 3 sur 3"></span><h3>Maîtrise avancée</h3><p>Routage et commutation Cisco, pare-feu FortiGate, VLAN, VPN IPSec, LAN / WAN, TCP/IP, Windows Server, Active Directory, GPO, DNS / DHCP, Microsoft 365, GLPI, fibre optique, VoIP, vidéosurveillance, contrôle d’accès</p></li>
+    <li><span class="tours" data-tours="2" role="img" aria-label="Niveau 2 sur 3"></span><h3>Maîtrise opérationnelle</h3><p>Linux (Ubuntu Server), Kali Linux, VMware, Hyper-V, tests d’intrusion web, Burp Suite, Sysmon, SIEM, Docker, VPS DigitalOcean, Nuclei, n8n, OSPF, Cisco ASA, SQL Server, Python, SQL, Netlify, Cloudflare DNS, React, Supabase, Vercel</p></li>
+    <li><span class="tours" data-tours="1" role="img" aria-label="Niveau 1 sur 3"></span><h3>En progression</h3><p>BGP, SD-WAN, IDS, Microsoft Azure, AWS, Oracle Database</p></li>
+  </ul>
+</section>
+<section class="preuve" id="certifications">
   <h2>Des compétences vérifiables</h2>
-  <p class="lead">Badges officiels vérifiables, liens fournis sur demande.</p>
-  <ul class="badges">
-    <li><img src="assets/certif-fca.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Fortinet Certified Associate in Cybersecurity (NSE 3)<small>2025 · valide jusqu’en 2027</small></li>
-    <li><img src="assets/certif-fcf.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Fortinet Certified Fundamentals in Cybersecurity<small>2025 · valide jusqu’en 2027</small></li>
-    <li><img src="assets/certif-google.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Google Cybersecurity Professional Certificate<small>Coursera · 2025</small></li>
-    <li><img src="assets/certif-eh.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Ethical Hacker<small>Cisco Networking Academy · 2025</small></li>
+  <p class="chapo">Badges officiels vérifiables, liens fournis sur demande.</p>
+  <div class="certifs"><ul class="badges">
+    <li><img src="assets/certif-fca.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Fortinet Certified Associate in Cybersecurity (NSE 3)<small>2025, valide jusqu’en 2027</small></li>
+    <li><img src="assets/certif-fcf.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Fortinet Certified Fundamentals in Cybersecurity<small>2025, valide jusqu’en 2027</small></li>
+    <li><img src="assets/certif-google.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Google Cybersecurity Professional Certificate<small>Coursera, 2025</small></li>
+    <li><img src="assets/certif-eh.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Ethical Hacker<small>Cisco Networking Academy, 2025</small></li>
   </ul>
-  <h2 class="moyen">En cours</h2>
-  <ul class="encours">
-    <li><b aria-hidden="true">CC</b><p><strong>ISC2 Certified in Cybersecurity (CC)</strong>Examen en préparation · cours officiel terminé en 2025</p></li>
-    <li><b aria-hidden="true">CCNA</b><p><strong>Cisco CCNA</strong>Examen en préparation · formation AXCS IT suivie en 2024</p></li>
-  </ul>
-</div></section>
-
-<section class="bande jour" id="formation" data-nom="Formation" data-passage="horizon" style="--suite:linear-gradient(#fff,#BFE0F8 14%,#4E9FE0 36%,#0D3A74 68%,#04142E)"><div class="in">
+  <div class="encours"><h3>En cours</h3><p><strong>ISC2 Certified in Cybersecurity (CC)</strong>Examen en préparation, cours officiel terminé en 2025</p><p><strong>Cisco CCNA</strong>Examen en préparation, formation AXCS IT suivie en 2024</p></div></div>
+</section>
+<section class="etudes" id="formation">
   <h2>Diplômes et formations</h2>
-  <div class="etudes">
-    <div><h3>Diplômes</h3><ul>
-    <li><b>Master 2 Télécommunications et Réseaux Informatiques</b>, UCAO, 2012. Mémoire : sécurisation d’un VPN IPSec par authentification forte.</li>
+  <div><div><h3>Diplômes</h3><ul class="points">
+    <li><b>Master 2 Télécommunications et Réseaux Informatiques</b>, UCAO, 2012. Mémoire&nbsp;: sécurisation d’un VPN IPSec par authentification forte.</li>
     <li><b>Licence professionnelle Génie Électrique et Informatique</b>, option Réseaux et Télécoms, UCAO, 2010.</li>
-    </ul></div>
-    <div><h3>Formations récentes</h3><ul>
-    <li>Cisco : Network Technician Career Path (2026), Networking Devices and Initial Configuration, IoT</li>
-    <li>Fortinet : FortiGate 7.6 Operator, Threat Landscape 3.0 (2025)</li>
+    </ul></div><div><h3>Formations récentes</h3><ul class="points">
+    <li>Cisco&nbsp;: Network Technician Career Path (2026), Networking Devices and Initial Configuration, IoT</li>
+    <li>Fortinet&nbsp;: FortiGate 7.6 Operator, Threat Landscape 3.0 (2025)</li>
     <li>AWS Security Fundamentals, 2e édition (2025)</li>
     <li>Google AI Essentials (2026)</li>
-    </ul></div>
-  </div>
+    </ul></div></div>
   <ul class="langues" aria-label="Langues"><li><strong>Français</strong> C2</li><li><strong>Anglais</strong> B1</li><li><strong>Fon</strong> courant</li></ul>
-</div></section>
-
-<section class="bande devis" id="contact" data-nom="Contact" data-passage="horizon"><div class="in">
-  <div class="mot-devis" data-heure><h2>Un réseau à sécuriser, une application à tester, une équipe à former ?</h2><p class="lead">Je réponds aux demandes de missions, d’audits et de collaborations, au Bénin et à distance. Pour un devis d’entreprise, passez par TechnoTrade Alliance.</p><p class="row suite"><a class="btn" href="https://technotrade-alliance.com/#devis" target="_blank" rel="noopener">Demander un devis ↗</a><a class="txt" href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire sur WhatsApp ↗</a></p></div>
-  <dl class="fiche joindre"><div><dt>E-mail</dt><dd><a href="mailto:contact@technotrade-alliance.com?subject=Demande%20depuis%20le%20portfolio">contact@technotrade-alliance.com</a></dd></div><div><dt>Téléphone</dt><dd><a href="tel:+2290143743925">+229 01 43 74 39 25</a></dd></div><div><dt>WhatsApp</dt><dd><a href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire un message ↗</a></dd></div></dl>
-</div></section>
-
+</section>
+<section class="fin" id="contact">
+  <div><h2>Un réseau à sécuriser, une application à tester, une équipe à former&nbsp;?</h2><p class="chapo">Je réponds aux demandes de missions, d’audits et de collaborations, au Bénin et à distance. Pour un devis d’entreprise, passez par TechnoTrade Alliance.</p>
+  <div class="ac"><a class="bt" href="https://technotrade-alliance.com/#devis" target="_blank" rel="noopener">Demander un devis</a><a class="ln" href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  <dl><div><dt>E-mail</dt><dd><a href="mailto:contact@technotrade-alliance.com?subject=Demande%20depuis%20le%20portfolio">contact@technotrade-alliance.com</a></dd></div><div><dt>Téléphone</dt><dd><a href="tel:+2290143743925">+229 01 43 74 39 25</a></dd></div><div><dt>WhatsApp</dt><dd><a href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire un message</a></dd></div></dl>
+</section>
+</div>
 </main>
-<canvas id="fond" aria-hidden="true"></canvas>
-<footer><div class="mot" data-mot aria-hidden="true"></div><div class="in pied"><div class="pied__bas"><p>© <span class="annee">2026</span> TechnoTrade Alliance · Bénin</p><p class="liens"><a href="https://technotrade-alliance.com/mentions-legales.html" target="_blank" rel="noopener">Mentions légales</a><a href="https://technotrade-alliance.com" target="_blank" rel="noopener">technotrade-alliance.com</a></p></div></div></footer>
-<a class="wa-fab" href="https://wa.me/2290165828042" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.6 8.6 0 0 0-7.4 13l-1.2 4.4 4.5-1.2A8.6 8.6 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 8.2c.3-.4.8-.4 1 0l.8 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.8c.4.2.4.7 0 1-.6.6-1.4 1-2.3.8-2.4-.6-4.2-2.4-4.8-4.8-.2-.9.1-1.8.6-2.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
-<script src="assets/metier/page.js?v=20261230a"></script>
-<script src="assets/accueil/ciel.js?v=20261230a"></script>
-<script src="assets/accueil/constellations.js?v=20261230a"></script>
-<script src="assets/accueil/formes.js?v=20261230a"></script>
-<script src="assets/accueil/traits.js?v=20261230a"></script>
-<script src="assets/accueil/formation.js?v=20261230a"></script>
-<script src="assets/accueil/neural.js?v=20261230a"></script>
-<script src="assets/accueil/symboles.js?v=20261230a"></script>
-<script src="assets/accueil/fond.js?v=20261230a"></script>
-<script src="assets/accueil/passages.js?v=20261230a"></script>
-<script src="assets/accueil/details.js?v=20261230a"></script>
-<script src="assets/portfolio.js?v=20261230a"></script>
+<footer>
+  <div class="pied__bas"><p>© <span class="annee">2026</span> TechnoTrade Alliance, Bénin</p><p><a href="https://technotrade-alliance.com/mentions-legales.html" target="_blank" rel="noopener">Mentions légales</a><a href="https://technotrade-alliance.com" target="_blank" rel="noopener">technotrade-alliance.com</a></p></div>
+  <p class="nom-pied">TechnoTrade ALLIANCE</p>
+</footer>
+<a class="wa-fab" href="https://wa.me/2290165828042" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.6 8.6 0 0 0-7.4 13l-1.2 4.4 4.5-1.2A8.6 8.6 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 8.2c.3-.4.8-.4 1 0l.8 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.8c.4.2.4.7 0 1-.6.6-1.4 1-2.3.8-2.4-.6-4.2-2.4-4.8-4.8-.2-.9.1-1.8.6-2.5Z" fill="currentColor"/></svg></a>
+<script type="module" src="assets/fil/mouvements.js?v=20261231a"></script>
+<script type="module" src="assets/fil/portfolio.js?v=20261231a"></script>
+<script type="module" src="assets/fil/page.js?v=20261231a"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://portfolio.technotrade-alliance.com/profil.html">
-<meta name="theme-color" content="#04142E">
+<meta name="theme-color" content="#0a1526">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="TechnoTrade Alliance">
@@ -21,72 +21,86 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ingénieur Réseaux et Systèmes au Bénin : je conçois, sécurise et fais tourner des infrastructures IT multisites.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261230a">
-<link rel="stylesheet" href="assets/accueil/style.css?v=20261230a">
-<link rel="stylesheet" href="assets/metier/style.css?v=20261230a">
-<link rel="stylesheet" href="assets/portfolio.css?v=20261230a">
-<script src="assets/js-flag.js?v=20261230a"></script>
+<link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="assets/fil/mur.js?v=20261231a">
+<link rel="modulepreload" href="assets/fil/dessins-portfolio.js?v=20261231a">
+<link rel="stylesheet" href="assets/fil/style.css?v=20261231a">
+<link rel="stylesheet" href="assets/fil/portfolio.css?v=20261231a">
+<script src="assets/js-flag.js?v=20261231a"></script>
+<script src="assets/fil/drapeau.js?v=20261231a"></script>
 </head>
 <body>
-<a class="skip" href="#main">Aller au contenu</a>
-<div class="origine"><header class="nav" id="nav">
-  <div class="nav__inner">
-    <a class="logo" href="#top"><span class="logo__text"><span class="logo__name">Melchiade <b>DAGBA</b></span></span></a>
-    <nav class="nav__links" aria-label="Sections"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a></nav>
-    <a class="btn nav__cta" href="#contact"><span class="btn__roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
-    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-  </div>
+<a class="skip" href="#bref">Aller au contenu après l’animation</a>
+<header class="tete mural" data-g="c" data-d="c">
+  <a class="lo nu" href="#top" aria-label="Melchiade DAGBA, haut de page"><span>Melchiade <b>DAGBA</b></span></a>
+  <nav aria-label="Sections"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#labo">Code</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a></nav>
+  <a class="devis-tete" href="#contact">Contact</a>
+  <button class="burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
-<div class="menu" id="menu" aria-hidden="true">
-  <nav class="menu__links" aria-label="Menu mobile"><a href="#bref"><span>01</span>En bref</a><a href="#parcours"><span>02</span>Parcours</a><a href="#projets"><span>03</span>Projets</a><a href="#competences"><span>04</span>Compétences</a><a href="#certifications"><span>05</span>Certifications</a><a href="#contact"><span>06</span>Contact</a></nav>
-</div></div>
-<nav class="reperes" aria-label="Repères dans la page"></nav>
+<dialog id="menu" aria-label="Menu">
+  <button type="button">Fermer</button>
+  <nav aria-label="Menu mobile"><a href="#bref">En bref</a><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#labo">Code</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+</dialog>
+
 <main id="main" tabindex="-1">
-<div class="stage" id="top" data-nom="Profil">
-  <div class="sky"><div><canvas id="constellation" aria-hidden="true"></canvas></div></div>
-  <div class="origine"><section class="hero" data-scene="shield" data-dark data-circuit=".6" data-x=".775" data-y=".52" data-scale=".345" data-my=".25" data-mscale=".3" data-malpha="1" data-par=".12">
-    <div class="wrap hero__inner">
-      <p class="label chemin hero__fade" style="--d:0ms">Profil · CV</p>
-      <h1 class="hero__title" aria-label="Melchiade DAGBA"><span class="hero__line" aria-hidden="true" style="--i:0"><span class="hero__line-in">Melchiade</span></span><span class="hero__line" aria-hidden="true" style="--i:1"><span class="hero__line-in">DAGBA</span></span></h1>
-      <p class="hero__metier hero__fade" style="--d:300ms">Ingénieur Réseaux et Systèmes · Infrastructures IT et Cybersécurité</p>
-      <p class="hero__body hero__fade" style="--d:420ms">Près de 10 ans d’administration et de sécurisation d’infrastructures IT multisites. Aujourd’hui responsable de l’informatique de 18 sites dans une société agro-industrielle. Master en Télécommunications et Réseaux, certifié Fortinet et Google en cybersécurité.</p>
-      <div class="hero__actions hero__fade" style="--d:540ms"><a class="btn" href="https://linkedin.com/in/melchiade-dagba-b5523aa0" target="_blank" rel="noopener"><span class="btn__roll"><span>LinkedIn ↗</span><span aria-hidden="true">LinkedIn ↗</span></span></a><a class="ghost" href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">Certifications sur Credly ↗</a></div>
-      <nav class="sommaire hero__fade" style="--d:680ms" aria-label="Dans cette page"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a></nav>
+<div class="murs quatre" id="top" data-suite="profil" data-entree>
+  <div class="fixe"><canvas aria-hidden="true"></canvas>
+    <div class="piste">
+      <section data-mur="#9fc3e3" style="--mur:#bcd5ea">
+        <h1>Melchiade DAGBA</h1>
+        <p>Ingénieur Réseaux et Systèmes. Près de 10&nbsp;ans d’administration et de sécurisation d’infrastructures IT multisites.</p>
+        <p>Master en Télécommunications et Réseaux, certifié Fortinet et Google en cybersécurité.</p>
+        <div class="ac"><a class="bt" href="https://linkedin.com/in/melchiade-dagba-b5523aa0" target="_blank" rel="noopener">Voir mon LinkedIn</a><a class="ln" href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">Certifications sur Credly</a></div>
+      </section>
+      <section class="s" data-mur="#0e2040" style="--mur:#0a1526">
+        <h2>18 sites sous ma responsabilité</h2>
+        <p>Deux usines et 16 points de vente d’une société agro-industrielle&nbsp;: réseau, serveurs, postes et support.</p>
+        <p class="px">20 à 30 incidents et demandes traités chaque mois</p>
+        <a class="ln" href="#parcours">Voir le parcours</a>
+      </section>
+      <section class="s" data-mur="#1f4a9e" style="--mur:#1f4a9e">
+        <h2>Une usine migrée en un seul week-end</h2>
+        <p>Pilotage de deux nouvelles salles serveurs, puis transfert de tout le réseau&nbsp;: fibre, routeurs, commutateurs, serveurs.</p>
+        <p class="px">Une demi-journée d’interruption seulement</p>
+        <a class="ln" href="#competences">Voir les compétences</a>
+      </section>
+      <section class="s" data-mur="#0e2040" style="--mur:#0a1526">
+        <h2>J’attaque en laboratoire pour mieux défendre</h2>
+        <p>Un domaine Windows, une machine attaquante isolée, un pare-feu entre les deux. Chaque attaque est jouée, détectée, puis neutralisée.</p>
+        <a class="ln" href="#labo-ad">Voir le laboratoire</a>
+      </section>
     </div>
-  </section></div>
+  </div>
 </div>
 
-<section class="bande jour" id="bref" data-nom="En bref" data-passage="horizon" style="--suite:linear-gradient(#fff,#BFE0F8 14%,#4E9FE0 36%,#0D3A74 68%,#04142E)"><div class="in">
-  <h2>En bref</h2>
-  <ul class="chiffres"><li><strong>~10 ans</strong><span>d’administration d’infrastructures IT</span></li><li><strong>18 sites</strong><span>sous ma responsabilité : 2 usines et 16 points de vente</span></li><li><strong>½ journée</strong><span>d’interruption pour migrer une salle serveurs en un week-end</span></li><li><strong>20 à 30</strong><span>incidents et demandes traités chaque mois</span></li></ul>
-  <dl class="fiche"><div><dt>Basé à</dt><dd>Bénin, mobile à l’international</dd></div><div><dt>Spécialités</dt><dd>Cisco, FortiGate, Windows Server et Active Directory</dd></div><div><dt>Diplôme</dt><dd>Master 2 Télécoms et Réseaux (UCAO)</dd></div><div><dt>Certifié</dt><dd>Fortinet FCA et FCF, Google Cybersecurity, Ethical Hacker (Cisco)</dd></div><div><dt>En cours</dt><dd>ISC2 CC, Cisco CCNA</dd></div><div><dt>Langues</dt><dd>Français (C2), anglais (B1), fon</dd></div></dl>
-</div></section>
-
-<section class="bande" id="parcours" data-nom="Parcours" data-passage="cristal" style="--suite:linear-gradient(#04142E,#0D3A74 36%,#5AA8E4 70%,#CBE6FB)"><div class="in">
+<div class="corps">
+<section class="bref" id="bref">
+  <div class="mur-cadre"><div class="pendu"><div class="rapport badge"><dl><div><dt>Basé à</dt><dd>Bénin, mobile à l’international</dd></div><div><dt>Spécialités</dt><dd>Cisco, FortiGate, Windows Server et Active Directory</dd></div><div><dt>Diplôme</dt><dd>Master 2 Télécoms et Réseaux (UCAO)</dd></div><div><dt>Certifié</dt><dd>Fortinet FCA et FCF, Google Cybersecurity, Ethical Hacker (Cisco)</dd></div><div><dt>En cours</dt><dd>ISC2 CC, Cisco CCNA</dd></div><div><dt>Langues</dt><dd>Français (C2), anglais (B1), fon</dd></div></dl></div></div></div>
+  <div><h2>En bref</h2>
+  <ul class="chiffres"><li><strong>10 ans</strong><span>ou presque, d’administration d’infrastructures IT</span></li><li><strong>18 sites</strong><span>sous ma responsabilité&nbsp;: 2 usines et 16 points de vente</span></li><li><strong>½ journée</strong><span>d’interruption pour migrer une salle serveurs en un week-end</span></li><li><strong>20 à 30</strong><span>incidents et demandes traités chaque mois</span></li></ul></div>
+</section>
+<section class="parcours" id="parcours">
   <h2>Expérience professionnelle</h2>
-  <ol class="ligne">
-    <li class="actuel"><p class="quand">10/2020 – aujourd’hui</p><div><h3>Correspondant IT, responsable informatique régional</h3><p class="lieu">Société agro-industrielle, Bénin · CDI · 2 usines et 16 points de vente</p><ul><li><b style="color:var(--text)"><strong>Projet phare :</strong></b> pilotage de la conception et de la construction de 2 nouvelles salles serveurs, puis transfert de tout le réseau (fibre, routeurs, commutateurs, serveurs). Migration d’une usine en un seul week-end, avec une demi-journée d’interruption seulement.</li><li>Déploiement et gestion de l’infrastructure de 2 usines (environ 30 utilisateurs) : FortiGate, Cisco, serveurs, postes</li><li>Active Directory, GPO, DNS et DHCP sur les serveurs Windows des usines</li><li>Support de 16 points de vente connectés en 4G, 20 à 30 incidents GLPI par mois, diagnostic à distance</li><li>Téléphonie IP et contrôle d’accès biométrique en usine</li><li>Sauvegardes, inventaire du parc et formation de tout le personnel aux logiciels métiers</li></ul></div></li>
-    <li><p class="quand">12/2016 – 09/2020</p><div><h3>Statisticien et chargé informatique</h3><p class="lieu">ATRAL, Terminal à conteneurs d’Allada · CDI</p><ul><li>Administration du réseau local du terminal (environ 12 postes et un serveur)</li><li>Tableaux de bord KPI et statistiques d’exploitation pour la direction</li></ul></div></li>
-    <li><p class="quand">10/2015 – 07/2016</p><div><h3>Assistant responsable sécurité (stage)</h3><p class="lieu">BGFIBank Bénin</p><ul><li>Contrôle d’accès physique biométrique et supervision de la vidéosurveillance</li></ul></div></li>
-    <li><p class="quand">01/2014 – 07/2014</p><div><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="lieu">Bénin Télécoms SA</p><ul><li>Interconnexion de sites distants : boucle locale radio, antennes, routeurs et fibre optique</li></ul></div></li>
-    <li><p class="quand">08/2012 – 06/2013</p><div><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="lieu">La Poste du Bénin</p><ul><li>Réseau d’une vingtaine de sites, VPN IPSec entre sites, audits de sécurité</li></ul></div></li>
+  <ol class="pas">
+    <li><h3>Correspondant IT, responsable informatique régional</h3><p class="quand">10/2020 – aujourd’hui</p><p>Société agro-industrielle, Bénin, CDI, 2 usines et 16 points de vente</p><ul class="points"><li><strong>Projet phare&nbsp;:</strong> pilotage de la conception et de la construction de 2 nouvelles salles serveurs, puis transfert de tout le réseau (fibre, routeurs, commutateurs, serveurs). Migration d’une usine en un seul week-end, avec une demi-journée d’interruption seulement.</li><li>Déploiement et gestion de l’infrastructure de 2 usines (environ 30 utilisateurs)&nbsp;: FortiGate, Cisco, serveurs, postes</li><li>Active Directory, GPO, DNS et DHCP sur les serveurs Windows des usines</li><li>Support de 16 points de vente connectés en 4G, 20 à 30 incidents GLPI par mois, diagnostic à distance</li><li>Téléphonie IP et contrôle d’accès biométrique en usine</li><li>Sauvegardes, inventaire du parc et formation de tout le personnel aux logiciels métiers</li></ul></li>
+    <li><h3>Statisticien et chargé informatique</h3><p class="quand">12/2016 – 09/2020</p><p>ATRAL, Terminal à conteneurs d’Allada, CDI</p><ul class="points"><li>Administration du réseau local du terminal (environ 12 postes et un serveur)</li><li>Tableaux de bord KPI et statistiques d’exploitation pour la direction</li></ul></li>
+    <li><h3>Assistant responsable sécurité (stage)</h3><p class="quand">10/2015 – 07/2016</p><p>BGFIBank Bénin</p><ul class="points"><li>Contrôle d’accès physique biométrique et supervision de la vidéosurveillance</li></ul></li>
+    <li><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="quand">01/2014 – 07/2014</p><p>Bénin Télécoms SA</p><ul class="points"><li>Interconnexion de sites distants&nbsp;: boucle locale radio, antennes, routeurs et fibre optique</li></ul></li>
+    <li><h3>Ingénieur télécoms et réseaux (stage)</h3><p class="quand">08/2012 – 06/2013</p><p>La Poste du Bénin</p><ul class="points"><li>Réseau d’une vingtaine de sites, VPN IPSec entre sites, audits de sécurité</li></ul></li>
   </ol>
-</div></section>
-
-<section class="bande bleu" id="projets" data-nom="Projets" data-passage="circuit" style="--suite:linear-gradient(#CBE6FB,#5AA8E4 30%,#0D3A74 66%,#04142E)"><div class="in">
-  <h2>Laboratoires de cybersécurité</h2>
-  <p class="lead">Des environnements montés de bout en bout pour pratiquer l’attaque, la détection et l’automatisation, sur des systèmes qui m’appartiennent.</p>
-  <div class="oeuvres">
-    <article class="carte oeuvre"><div><p class="genre">Laboratoire · red team / blue team</p><h3>Cycle d’attaque et de défense sur Active Directory</h3><p>Un laboratoire isolé monté de bout en bout pour pratiquer l’attaque, la détection et le durcissement d’un domaine Windows, puis transposer ces réflexes à la sécurisation des réseaux clients.</p></div><div><ul><li>Domaine Active Directory (Windows Server 2022) segmenté par pare-feu pfSense en zones « corp » et « rouge », avec une machine attaquante Kali isolée</li><li>Attaques jouées puis neutralisées : Kerberoasting, AS-REP Roasting, compte à privilèges excessif, partage de fichiers trop ouvert</li><li>Détection côté défense : journaux Windows et Sysmon, règles SIEM sur les tickets Kerberos faibles (RC4) et les élévations de droits</li><li>Durcissement : chiffrement AES et mots de passe longs, cloisonnement des comptes d’administration, politique inter-zones type FortiGate</li><li>Chaque attaque reliée à sa détection et à sa remédiation, cartographiée sur MITRE ATT&amp;CK, la cyber kill chain et le NIST</li></ul><ul class="outils"><li>Active Directory</li><li>Windows Server 2022</li><li>pfSense</li><li>Kali Linux</li><li>Sysmon</li><li>SIEM</li><li>MITRE ATT&amp;CK</li></ul></div></article>
-    <article class="carte oeuvre"><div><p class="genre">Laboratoire · automatisation</p><h3>Banc d’essai de scan de vulnérabilités</h3><p>D’abord monté en local sous Windows, le banc tourne depuis novembre 2026 sur un VPS dans le cloud, pour automatiser la détection de vulnérabilités et le rapport qui en découle.</p></div><div><ul><li>Serveur Ubuntu chez DigitalOcean, durci : connexion par clé uniquement, fail2ban, pare-feu local et pare-feu cloud</li><li>Scan de vulnérabilités avec Nuclei dans un conteneur Docker, externe et non intrusif, sur des cibles autorisées par écrit uniquement</li><li>Scan mensuel planifié (cron) par un script Bash, avec contrôle direct des certificats (émetteur, noms, expiration)</li><li>Résultats envoyés à n8n, qui prépare le rapport par e-mail et alerte en cas d’erreur</li></ul><ul class="outils"><li>DigitalOcean</li><li>Ubuntu</li><li>Docker</li><li>Nuclei</li><li>n8n</li><li>cron</li><li>Bash</li><li>OpenSSL</li></ul></div></article>
+</section>
+<section class="realisations" id="projets">
+  <div class="tx"><h2>Laboratoires de cybersécurité</h2><p>Des environnements montés de bout en bout pour pratiquer l’attaque, la détection et l’automatisation, sur des systèmes qui m’appartiennent.</p></div>
+  <div class="travaux">
+    <details class="travail" id="labo-ad"><summary><h3>Cycle d’attaque et de défense sur Active Directory</h3><p class="det">Un laboratoire isolé monté de bout en bout pour pratiquer l’attaque, la détection et le durcissement d’un domaine Windows, puis transposer ces réflexes à la sécurisation des réseaux clients.</p><span class="genre">Laboratoire, attaque et défense</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Domaine Active Directory (Windows Server 2022) segmenté par pare-feu pfSense en zones «&nbsp;corp&nbsp;» et «&nbsp;rouge&nbsp;», avec une machine attaquante Kali isolée</li><li>Attaques jouées puis neutralisées&nbsp;: Kerberoasting, AS-REP Roasting, compte à privilèges excessif, partage de fichiers trop ouvert</li><li>Détection côté défense&nbsp;: journaux Windows et Sysmon, règles SIEM sur les tickets Kerberos faibles (RC4) et les élévations de droits</li><li>Durcissement&nbsp;: chiffrement AES et mots de passe longs, cloisonnement des comptes d’administration, politique inter-zones type FortiGate</li><li>Chaque attaque reliée à sa détection et à sa remédiation, cartographiée sur MITRE ATT&amp;CK, la cyber kill chain et le NIST</li></ul><p class="outils"><b>Outils&nbsp;:</b> Active Directory, Windows Server 2022, pfSense, Kali Linux, Sysmon, SIEM, MITRE ATT&amp;CK</p></div></details>
+    <details class="travail"><summary><h3>Banc d’essai de scan de vulnérabilités</h3><p class="det">D’abord monté en local sous Windows, le banc tourne depuis novembre 2026 sur un VPS dans le cloud, pour automatiser la détection de vulnérabilités et le rapport qui en découle.</p><span class="genre">Laboratoire, automatisation</span><i aria-hidden="true"></i></summary>
+      <div class="dedans"><ul class="points"><li>Serveur Ubuntu chez DigitalOcean, durci&nbsp;: connexion par clé uniquement, fail2ban, pare-feu local et pare-feu cloud</li><li>Scan de vulnérabilités avec Nuclei dans un conteneur Docker, externe et non intrusif, sur des cibles autorisées par écrit uniquement</li><li>Scan mensuel planifié (cron) par un script Bash, avec contrôle direct des certificats (émetteur, noms, expiration)</li><li>Résultats envoyés à n8n, qui prépare le rapport par e-mail et alerte en cas d’erreur</li></ul><p class="outils"><b>Outils&nbsp;:</b> DigitalOcean, Ubuntu, Docker, Nuclei, n8n, cron, Bash, OpenSSL</p></div></details>
   </div>
-</div></section>
-
-<section class="bande" id="labo" data-nom="Code" data-passage="etoiles" style="--suite:linear-gradient(#04142E,#0D3A74 36%,#5AA8E4 70%,#CBE6FB)"><div class="in atelier">
-  <div><h2>Automatiser le contrôle d’accès</h2><p class="source">Laboratoire du Google Cybersecurity Professional Certificate</p></div>
-  <figure class="terminal" aria-label="Code Python de l'algorithme"><figcaption><i></i><i></i><i></i>mise_a_jour_allow_list.py</figcaption><pre tabindex="0"><code><span class="c"># Fichier contenant les adresses IP autorisées</span>
+</section>
+<section class="atelier" id="labo">
+  <div class="tx"><h2>Automatiser le contrôle d’accès</h2><p>Laboratoire du Google Cybersecurity Professional Certificate</p></div>
+  <div class="deux"><figure class="terminal" aria-label="Code Python de l'algorithme"><figcaption>mise_a_jour_allow_list.py</figcaption><pre tabindex="0"><code><span class="c"># Fichier contenant les adresses IP autorisées</span>
 import_file = <span class="s">"allow_list.txt"</span>
 
 <span class="c"># Adresses qui ne doivent plus avoir accès (exemple)</span>
@@ -107,72 +121,54 @@ ip_addresses = ip_addresses.<span class="f">split</span>()
 ip_addresses = <span class="s">"\n"</span>.<span class="f">join</span>(ip_addresses)
 <span class="k">with</span> <span class="f">open</span>(import_file, <span class="s">"w"</span>) <span class="k">as</span> file:
     file.<span class="f">write</span>(ip_addresses)</code></pre></figure>
-  <div class="explique"><div><h3>Mettre à jour une liste d’adresses IP autorisées</h3><p>L’accès à un contenu restreint dépend d’une liste d’adresses IP autorisées, le fichier <code>allow_list.txt</code>. Quand des accès doivent être retirés, les supprimer à la main est lent et source d’erreurs. J’ai écrit un algorithme qui fait la mise à jour automatiquement.</p><p><strong>Résultat :</strong> les adresses retirées perdent l’accès au contenu restreint, sans aucune modification manuelle du fichier.</p></div>
-  <ol><li>Ouvrir le fichier avec <code>with open()</code>, qui le referme tout seul</li><li>Lire son contenu avec <code>.read()</code> et le transformer en liste avec <code>.split()</code></li><li>Parcourir la liste de suppression <code>remove_list</code> avec une boucle <code>for</code></li><li>Vérifier que l’adresse existe avant de la retirer avec <code>.remove()</code>, pour éviter une erreur</li><li>Réécrire le fichier avec <code>.join()</code> et le mode <code>"w"</code></li></ol></div>
-</div></section>
-
-<section class="bande bleu" id="competences" data-nom="Compétences" data-passage="circuit" style="--suite:linear-gradient(#CBE6FB,#5AA8E4 30%,#0D3A74 66%,#04142E)"><div class="in">
+  <div class="explique"><h3>Mettre à jour une liste d’adresses IP autorisées</h3><p>L’accès à un contenu restreint dépend d’une liste d’adresses IP autorisées, le fichier <code>allow_list.txt</code>. Quand des accès doivent être retirés, les supprimer à la main est lent et source d’erreurs. J’ai écrit un algorithme qui fait la mise à jour automatiquement.</p><p><strong>Résultat&nbsp;:</strong> les adresses retirées perdent l’accès au contenu restreint, sans aucune modification manuelle du fichier.</p><ol><li>Ouvrir le fichier avec <code>with open()</code>, qui le referme tout seul</li><li>Lire son contenu avec <code>.read()</code> et le transformer en liste avec <code>.split()</code></li><li>Parcourir la liste de suppression <code>remove_list</code> avec une boucle <code>for</code></li><li>Vérifier que l’adresse existe avant de la retirer avec <code>.remove()</code>, pour éviter une erreur</li><li>Réécrire le fichier avec <code>.join()</code> et le mode <code>"w"</code></li></ol></div></div>
+</section>
+<section class="savoir" id="competences">
   <h2>Ce que je maîtrise, et à quel niveau</h2>
-  <div class="niveaux">
-    <article class="carte niveau"><h3>Maîtrise avancée</h3><span class="barres" role="img" aria-label="Niveau 3 sur 3"><i class="on"></i><i class="on"></i><i class="on"></i></span><ul><li>Routage et commutation Cisco</li><li>Pare-feu FortiGate</li><li>VLAN</li><li>VPN IPSec</li><li>LAN / WAN</li><li>TCP/IP</li><li>Windows Server</li><li>Active Directory</li><li>GPO</li><li>DNS / DHCP</li><li>Microsoft 365</li><li>GLPI</li><li>Fibre optique</li><li>VoIP</li><li>Vidéosurveillance</li><li>Contrôle d’accès</li></ul></article>
-    <article class="carte niveau"><h3>Maîtrise opérationnelle</h3><span class="barres" role="img" aria-label="Niveau 2 sur 3"><i class="on"></i><i class="on"></i><i></i></span><ul><li>Linux (Ubuntu Server)</li><li>Kali Linux</li><li>VMware</li><li>Hyper-V</li><li>Tests d’intrusion web</li><li>Burp Suite</li><li>Sysmon</li><li>SIEM</li><li>Docker</li><li>VPS DigitalOcean</li><li>Nuclei</li><li>n8n</li><li>OSPF</li><li>Cisco ASA</li><li>SQL Server</li><li>Python</li><li>SQL</li><li>Netlify</li><li>Cloudflare DNS</li><li>React</li><li>Supabase</li><li>Vercel</li></ul></article>
-    <article class="carte niveau"><h3>En progression</h3><span class="barres" role="img" aria-label="Niveau 1 sur 3"><i class="on"></i><i></i><i></i></span><ul><li>BGP</li><li>SD-WAN</li><li>IDS</li><li>Microsoft Azure</li><li>AWS</li><li>Oracle Database</li></ul></article>
-  </div>
-</div></section>
-
-<section class="bande" id="certifications" data-nom="Certifications" data-passage="etoiles" style="--suite:linear-gradient(#04142E,#0D3A74 34%,#4E9FE0 66%,#BFE0F8 86%,#fff)"><div class="in">
+  <ul class="niveaux">
+    <li><span class="tours" data-tours="3" role="img" aria-label="Niveau 3 sur 3"></span><h3>Maîtrise avancée</h3><p>Routage et commutation Cisco, pare-feu FortiGate, VLAN, VPN IPSec, LAN / WAN, TCP/IP, Windows Server, Active Directory, GPO, DNS / DHCP, Microsoft 365, GLPI, fibre optique, VoIP, vidéosurveillance, contrôle d’accès</p></li>
+    <li><span class="tours" data-tours="2" role="img" aria-label="Niveau 2 sur 3"></span><h3>Maîtrise opérationnelle</h3><p>Linux (Ubuntu Server), Kali Linux, VMware, Hyper-V, tests d’intrusion web, Burp Suite, Sysmon, SIEM, Docker, VPS DigitalOcean, Nuclei, n8n, OSPF, Cisco ASA, SQL Server, Python, SQL, Netlify, Cloudflare DNS, React, Supabase, Vercel</p></li>
+    <li><span class="tours" data-tours="1" role="img" aria-label="Niveau 1 sur 3"></span><h3>En progression</h3><p>BGP, SD-WAN, IDS, Microsoft Azure, AWS, Oracle Database</p></li>
+  </ul>
+</section>
+<section class="preuve" id="certifications">
   <h2>Des compétences vérifiables</h2>
-  <p class="lead">Toutes les certifications obtenues sont vérifiables sur <a href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">credly.com/users/melchiade-dagba ↗</a></p>
-  <ul class="badges">
-    <li><img src="assets/certif-fca.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Fortinet Certified Associate in Cybersecurity (NSE 3)<small>2025 · valide jusqu’en 2027</small></li>
-    <li><img src="assets/certif-fcf.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Fortinet Certified Fundamentals in Cybersecurity<small>2025 · valide jusqu’en 2027</small></li>
-    <li><img src="assets/certif-google.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Google Cybersecurity Professional Certificate<small>Coursera · 2025</small></li>
-    <li><img src="assets/certif-eh.webp" width="120" height="120" alt="" loading="lazy" decoding="async">Ethical Hacker<small>Cisco Networking Academy · 2025</small></li>
+  <p class="chapo">Toutes les certifications obtenues sont vérifiables sur <a href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">credly.com/users/melchiade-dagba</a></p>
+  <div class="certifs"><ul class="badges">
+    <li><img src="assets/certif-fca.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Fortinet Certified Associate in Cybersecurity (NSE 3)<small>2025, valide jusqu’en 2027</small></li>
+    <li><img src="assets/certif-fcf.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Fortinet Certified Fundamentals in Cybersecurity<small>2025, valide jusqu’en 2027</small></li>
+    <li><img src="assets/certif-google.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Google Cybersecurity Professional Certificate<small>Coursera, 2025</small></li>
+    <li><img src="assets/certif-eh.webp" width="210" height="210" alt="" loading="lazy" decoding="async">Ethical Hacker<small>Cisco Networking Academy, 2025</small></li>
   </ul>
-  <h2 class="moyen">En cours</h2>
-  <ul class="encours">
-    <li><b aria-hidden="true">CC</b><p><strong>ISC2 Certified in Cybersecurity (CC)</strong>Examen en préparation · cours officiel terminé en 2025</p></li>
-    <li><b aria-hidden="true">CCNA</b><p><strong>Cisco CCNA</strong>Examen en préparation · formation AXCS IT suivie en 2024</p></li>
-  </ul>
-</div></section>
-
-<section class="bande jour" id="formation" data-nom="Formation" data-passage="horizon" style="--suite:linear-gradient(#fff,#BFE0F8 14%,#4E9FE0 36%,#0D3A74 68%,#04142E)"><div class="in">
+  <div class="encours"><h3>En cours</h3><p><strong>ISC2 Certified in Cybersecurity (CC)</strong>Examen en préparation, cours officiel terminé en 2025</p><p><strong>Cisco CCNA</strong>Examen en préparation, formation AXCS IT suivie en 2024</p></div></div>
+</section>
+<section class="etudes" id="formation">
   <h2>Diplômes et formations</h2>
-  <div class="etudes">
-    <div><h3>Diplômes</h3><ul>
-    <li><b>Master 2 Télécommunications et Réseaux Informatiques</b>, UCAO, 2012. Mémoire : sécurisation d’un VPN IPSec par authentification forte.</li>
+  <div><div><h3>Diplômes</h3><ul class="points">
+    <li><b>Master 2 Télécommunications et Réseaux Informatiques</b>, UCAO, 2012. Mémoire&nbsp;: sécurisation d’un VPN IPSec par authentification forte.</li>
     <li><b>Licence professionnelle Génie Électrique et Informatique</b>, option Réseaux et Télécoms, UCAO, 2010.</li>
-    </ul></div>
-    <div><h3>Formations récentes</h3><ul>
-    <li>Cisco : Network Technician Career Path (2026), Networking Devices and Initial Configuration, IoT</li>
-    <li>Fortinet : FortiGate 7.6 Operator, Threat Landscape 3.0 (2025)</li>
+    </ul></div><div><h3>Formations récentes</h3><ul class="points">
+    <li>Cisco&nbsp;: Network Technician Career Path (2026), Networking Devices and Initial Configuration, IoT</li>
+    <li>Fortinet&nbsp;: FortiGate 7.6 Operator, Threat Landscape 3.0 (2025)</li>
     <li>AWS Security Fundamentals, 2e édition (2025)</li>
     <li>Google AI Essentials (2026)</li>
-    </ul></div>
-  </div>
+    </ul></div></div>
   <ul class="langues" aria-label="Langues"><li><strong>Français</strong> C2</li><li><strong>Anglais</strong> B1</li><li><strong>Fon</strong> courant</li></ul>
-</div></section>
-
-<section class="bande devis" id="contact" data-nom="Contact" data-passage="horizon"><div class="in">
-  <div class="mot-devis"><h2>Échangeons sur votre poste ou votre projet</h2><p class="lead">Disponible au Bénin et à l’international. Mon CV détaillé est disponible sur demande.</p><p class="row suite"><a class="btn" href="mailto:dagbam@gmail.com?subject=Contact%20depuis%20votre%20profil">Écrire un e-mail</a><a class="txt" href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire sur WhatsApp ↗</a></p></div>
-  <dl class="fiche joindre"><div><dt>Téléphone</dt><dd><a href="tel:+2290143743925">+229 01 43 74 39 25</a></dd></div><div><dt>E-mail</dt><dd><a href="mailto:dagbam@gmail.com?subject=Contact%20depuis%20votre%20profil">dagbam@gmail.com</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/melchiade-dagba-b5523aa0" target="_blank" rel="noopener">melchiade-dagba ↗</a></dd></div><div><dt>Credly</dt><dd><a href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">credly.com/users/melchiade-dagba ↗</a></dd></div></dl>
-</div></section>
-
+</section>
+<section class="fin" id="contact">
+  <div><h2>Échangeons sur votre poste ou votre projet</h2><p class="chapo">Disponible au Bénin et à l’international. Mon CV détaillé est disponible sur demande.</p>
+  <div class="ac"><a class="bt" href="mailto:dagbam@gmail.com?subject=Contact%20depuis%20votre%20profil">Écrire un e-mail</a><a class="ln" href="https://wa.me/2290165828042" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  <dl><div><dt>Téléphone</dt><dd><a href="tel:+2290143743925">+229 01 43 74 39 25</a></dd></div><div><dt>E-mail</dt><dd><a href="mailto:dagbam@gmail.com?subject=Contact%20depuis%20votre%20profil">dagbam@gmail.com</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/melchiade-dagba-b5523aa0" target="_blank" rel="noopener">melchiade-dagba</a></dd></div><div><dt>Credly</dt><dd><a href="https://credly.com/users/melchiade-dagba" target="_blank" rel="noopener">credly.com/users/melchiade-dagba</a></dd></div></dl>
+</section>
+</div>
 </main>
-<canvas id="fond" aria-hidden="true"></canvas>
-<footer><div class="mot" data-mot="Melchiade|DAGBA" aria-hidden="true"></div><div class="in pied"><div class="pied__bas"><p>© <span class="annee">2026</span> Melchiade DAGBA · Bénin</p><p>Ingénieur Réseaux et Systèmes</p></div></div></footer>
-<a class="wa-fab" href="https://wa.me/2290165828042" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.6 8.6 0 0 0-7.4 13l-1.2 4.4 4.5-1.2A8.6 8.6 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 8.2c.3-.4.8-.4 1 0l.8 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.8c.4.2.4.7 0 1-.6.6-1.4 1-2.3.8-2.4-.6-4.2-2.4-4.8-4.8-.2-.9.1-1.8.6-2.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
-<script src="assets/metier/page.js?v=20261230a"></script>
-<script src="assets/accueil/ciel.js?v=20261230a"></script>
-<script src="assets/accueil/constellations.js?v=20261230a"></script>
-<script src="assets/accueil/formes.js?v=20261230a"></script>
-<script src="assets/accueil/traits.js?v=20261230a"></script>
-<script src="assets/accueil/formation.js?v=20261230a"></script>
-<script src="assets/accueil/neural.js?v=20261230a"></script>
-<script src="assets/accueil/symboles.js?v=20261230a"></script>
-<script src="assets/accueil/fond.js?v=20261230a"></script>
-<script src="assets/accueil/passages.js?v=20261230a"></script>
-<script src="assets/accueil/details.js?v=20261230a"></script>
-<script src="assets/portfolio.js?v=20261230a"></script>
+<footer>
+  <div class="pied__bas"><p>© <span class="annee">2026</span> Melchiade DAGBA, Bénin</p><p>Ingénieur Réseaux et Systèmes</p></div>
+  <p class="nom-pied">Melchiade DAGBA</p>
+</footer>
+<a class="wa-fab" href="https://wa.me/2290165828042" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.6 8.6 0 0 0-7.4 13l-1.2 4.4 4.5-1.2A8.6 8.6 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 8.2c.3-.4.8-.4 1 0l.8 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.8c.4.2.4.7 0 1-.6.6-1.4 1-2.3.8-2.4-.6-4.2-2.4-4.8-4.8-.2-.9.1-1.8.6-2.5Z" fill="currentColor"/></svg></a>
+<script type="module" src="assets/fil/mouvements.js?v=20261231a"></script>
+<script type="module" src="assets/fil/portfolio.js?v=20261231a"></script>
+<script type="module" src="assets/fil/page.js?v=20261231a"></script>
 </body>
 </html>
