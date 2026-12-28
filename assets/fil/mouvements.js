@@ -1,6 +1,6 @@
 // Portfolio « Le fil d'or » : titres des murs, coutures entre sections, et le fil jusqu'au bout de la page.
 // Rien ici ne dépend de la 3D : le texte de la première vue n'attend pas son chargement. Les réglages sont dans style.css, « Mouvements ».
-import { creer, laiton, nom } from './trame.js?v=20261231b';
+import { creer, laiton, nom } from './trame.js?v=20261231c';
 
 const $$ = (s, r = document) => [...r.querySelectorAll(s)], racine = document.documentElement;
 

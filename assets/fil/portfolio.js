@@ -1,8 +1,8 @@
 // Portfolio : ce qui lui est propre. Les services sur le fil, la bascule de la salle serveurs, le parcours, les niveaux, les volets et le bouton WhatsApp.
 // Sans script, tout le texte est affiché.
-import { suivre, serpenter } from './mouvements.js?v=20261231b';
-import { creer, laiton } from './trame.js?v=20261231b';
-import { EQUIPEMENTS, rond } from './dessins.js?v=20261231b';
+import { suivre, serpenter } from './mouvements.js?v=20261231c';
+import { creer, laiton } from './trame.js?v=20261231c';
+import { EQUIPEMENTS, rond } from './dessins.js?v=20261231c';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const VIF = document.documentElement.classList.contains('vif');

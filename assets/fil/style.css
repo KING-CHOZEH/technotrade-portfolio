@@ -83,7 +83,7 @@ p{text-wrap:pretty}a{color:inherit;text-underline-offset:6px;text-decoration-thi
 /* Preuves */
 .preuve{--fond:var(--ciel)}.tx{display:grid;grid-template-columns:2fr 1fr;align-items:end}.tx p{padding-left:32px}
 .tests{display:grid;grid-template-columns:repeat(3,1fr);margin-top:var(--bloc);border-top:3px solid var(--nuit)}.tests>div{padding:24px 32px 0 0}.tests>div+div{border-left:1px solid #0a152660;padding-left:32px}.tests>div:last-child{padding-right:0}.tests time{display:block;font-weight:600;margin-bottom:16px}.tests p{margin-top:16px}
-.certifs{margin-top:var(--bloc);background:#fff;padding:clamp(24px,4vw,64px)}.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:32px 0;font-weight:600;line-height:1.25}.badges img{width:min(100%,210px);margin-bottom:16px;transition:rotate .5s cubic-bezier(.3,1.7,.5,1)}.badges li:hover img{rotate:-6deg}
+.certifs{margin-top:var(--bloc);background:#fff;padding:clamp(24px,4vw,64px)}.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:32px var(--g);margin:32px 0;font-weight:600;line-height:1.25}.badges img{width:min(100%,210px);margin-bottom:16px;transition:rotate .5s cubic-bezier(.3,1.7,.5,1)}.badges li:hover img{rotate:-6deg}
 
 /* Akwe et Kreno */
 .apps{display:grid;grid-template-columns:minmax(330px,4fr) 7fr;gap:64px var(--g);align-items:start}.apps .mur-cadre{display:grid;justify-items:center}
@@ -158,7 +158,7 @@ footer{--fond:var(--nuit)}.etapes{--fond:#15233f}footer{position:relative;backgr
   .film,.tx,.tests,.apps,.faq,.devis{grid-template-columns:minmax(0,1fr)}
   .tx{gap:24px}.tx p{padding-left:0}.tests>div,.tests>div+div{padding:24px 0 32px;border-left:0}.tests>div+div{border-top:1px solid #0a152660}.tests time{margin-bottom:8px}.badges{gap:32px 24px}
   .descend .wa-fab{translate:0 100px}
-  .badges{grid-template-columns:1fr 1fr}.pied__nav{grid-template-columns:1fr 1fr}#contactList{overflow-wrap:anywhere}
+  .badges{grid-template-columns:1fr 1fr}.badges li:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;align-items:center}.badges li:last-child:nth-child(odd) img{grid-row:1/3;margin:0}.badges li:last-child:nth-child(odd) small{align-self:start}.pied__nav{grid-template-columns:1fr 1fr}#contactList{overflow-wrap:anywhere}
 }
 @media(max-width:560px){.qform{grid-template-columns:minmax(0,1fr)}.kreno{grid-template-columns:1fr;gap:24px}.kreno img{width:110px;border-radius:24px}:is(.tarifs,.institutions li) a{gap:4px 16px}:is(.tarifs,.institutions) b{font-size:23px}.institutions{margin-inline:calc(var(--m)*-1)}.institutions li a{grid-template-columns:1fr}.institutions b{grid-area:auto;margin-top:4px}.rapport{padding:24px}.note b{font-size:120px}.pied__nav{grid-template-columns:1fr}}
 /* Petits téléphones : tout le texte du mur reste visible au-dessus du bord */

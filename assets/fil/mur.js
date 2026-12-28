@@ -1,6 +1,6 @@
 // Un fil de laiton en 3D, tendu le long de murs peints. La page défile vers le bas, les murs passent de droite à gauche,
 // et chaque dessin se forme pendant que son mur entre. Une seule géométrie par mur, dessinée seulement quand quelque chose bouge.
-import * as T from './three-fil.js?v=20261231b';
+import * as T from './three-fil.js?v=20261231c';
 
 const CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const H = 10, DIST = H / 2 / Math.tan(12 * Math.PI / 180), COTES = 12;
