@@ -1,6 +1,6 @@
 // Un fil de laiton en 3D, tendu le long de murs peints. La page défile vers le bas, les murs passent de droite à gauche,
 // et chaque dessin se forme pendant que son mur entre. Une seule géométrie par mur, dessinée seulement quand quelque chose bouge.
-import * as T from './three-fil.js?v=20261231a';
+import * as T from './three-fil.js?v=20261231b';
 
 const CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const H = 10, DIST = H / 2 / Math.tan(12 * Math.PI / 180), COTES = 12;
@@ -177,13 +177,15 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
     const ech = etroit ? Math.min(W * .84 / 5.2, (haut() - pied()) / 4.4) : Math.min(W * .44 / 5, 7.2 / 4.8);
     batirMurs(); batirObjets(ech, batirFil(ech));
     const c = soleil.shadow.camera, q = W * .62 + 3; Object.assign(c, { left: -q, right: q, top: 9, bottom: -9, near: 1, far: 40 }); c.updateProjectionMatrix();
-    zone.style.height = (N - 1 + PRO) * (etroit ? 95 : 105) + 100 + 'svh'; lire();
+    zone.style.height = (N - 1 + PRO) * (etroit ? 95 : 105) + 100 + POSE + 'svh'; lire();
   }
 
+  // POSE : en fin de suite, le dernier mur reste entier avant que la section suivante ne monte (en svh)
+  const POSE = 36, course = () => zone.offsetHeight - innerHeight - innerHeight * POSE / 100;
   const PRO = CALME ? 0 : prologue; let tire = 0;
   let but = 0, ici = 0, bx = 0, by = 0, sx = 0, sy = 0, depart = 0, avance = CALME ? 1 : 0, trame = 0, avant = 0, vis = false, actif = -1, lentes = 0, mesures = 0, elan = null, rappel = 0, pAvant = 0;
   function lire() {
-    const r = zone.getBoundingClientRect(); but = borne(-r.top / (r.height - innerHeight)) * (N - 1 + PRO);
+    const r = zone.getBoundingClientRect(); but = borne(-r.top / course()) * (N - 1 + PRO);
     if (PRO) { tire = borne((but - .04) / PRO); but = Math.max(0, but - PRO); }
     const mur = Math.floor(but); but = mur + lisse(.14, .86, but - mur); // chaque mur marque un temps d'arrêt, texte entier
     if (CALME) but = Math.round(but); // animations réduites : on change de mur sans glisser
@@ -241,7 +243,7 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
   let largeur = 0; new ResizeObserver(() => { if (innerWidth !== largeur || Math.abs(toile.clientHeight - HT) > 90) { largeur = innerWidth; batir(); } }).observe(toile);
   if (!CALME) addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || !vis) return; bx = e.clientX / innerWidth - .5; by = e.clientY / innerHeight - .5; demander(); }, { passive: true });
 
-  const aller = i => scrollTo({ top: zone.offsetTop + (i && i + PRO) / (N - 1 + PRO) * (zone.offsetHeight - innerHeight), behavior: 'auto' });
+  const aller = i => scrollTo({ top: zone.offsetTop + (i && i + PRO) / (N - 1 + PRO) * course(), behavior: 'auto' });
   // Au clavier, un lien visé amène son mur
   piste.addEventListener('focusin', e => { const i = pages.indexOf(e.target.closest('section')); piste.parentElement.scrollLeft = 0; if (Math.abs(but - i) > .4) aller(i); });
   return { aller };

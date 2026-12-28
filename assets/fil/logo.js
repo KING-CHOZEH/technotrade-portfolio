@@ -1,6 +1,6 @@
 // Le logo de l'en-tête : le globe de verre et ses trois orbites, en 3D. Mêmes matières que l'ancien accueil (accueil/scene.js),
 // mais les orbites ont leur propre opacité, pour rester visibles sur un mur clair.
-import * as T from './three-fil.js?v=20261231a';
+import * as T from './three-fil.js?v=20261231b';
 
 const CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const NORMALE = `varying vec3 vP;varying vec3 vN;varying vec3 vV;varying vec3 vD;

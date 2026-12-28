@@ -42,7 +42,7 @@ p{text-wrap:pretty}a{color:inherit;text-underline-offset:6px;text-decoration-thi
 .piste section{background:var(--mur);padding:120px var(--m) 96px}.piste section>*{max-width:46rem}.s{color:#fff}
 .piste p{font-size:clamp(18px,1.55vw,25px);line-height:1.45;margin-top:24px}.piste .px{font-weight:600;margin-top:16px}.piste section>.ln{margin-top:16px}
 .etapes h2{padding:70px var(--m) 0;background:var(--nuit);color:#fff}.piste h3{font-size:clamp(40px,5.4vw,94px);line-height:.98;letter-spacing:-.022em}
-.anime .murs{height:940svh}.anime .etapes{height:310svh}
+.anime .murs{height:1065svh}.anime .etapes{height:346svh}
 .anime .fixe{position:sticky;top:0;height:100svh;overflow:clip;background:var(--nuit)}.anime .etapes .fixe{background:var(--fond)}
 .anime .murs canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}.anime canvas.prete{opacity:1}
 .anime .mur1{top:105svh}
@@ -138,9 +138,9 @@ footer{--fond:var(--nuit)}.etapes{--fond:#15233f}footer{position:relative;backgr
   .vif :is(.corps>section,.murs,footer){view-timeline:--s block}
   .vif .corps>section,.vif.anime .fixe{animation:quitter linear;animation-timeline:--s;animation-range:exit 0% exit 100%}
   .vif .corps>section::after,.vif.anime .fixe::after{content:"";position:absolute;inset:0;z-index:3;background:#03070f;opacity:0;pointer-events:none;animation:voiler linear;animation-timeline:--s;animation-range:exit 0% exit 100%}
-  .vif .couture{display:block;position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:max(11vw,90px);overflow:visible;pointer-events:none;}
+  .vif .couture{display:block;position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(72px,7vw,120px);overflow:visible;pointer-events:none;}
   .couture path{fill:var(--fond,var(--perle));animation:tendre linear both;animation-timeline:--s;animation-range:entry 5% entry 92%}.couture path+path{fill:none;stroke:var(--or);stroke-width:4;vector-effect:non-scaling-stroke}
-  .vif .player{animation:cadrer linear both;animation-timeline:view();animation-range:entry 20% cover 46%}.vif .player img{animation:approcher linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+  .vif .player{animation:cadrer linear both;animation-timeline:view();animation-range:entry 15% entry 100%}.vif .player img{animation:approcher linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
   .vif .certifs{--de:140px;animation:monter linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
 }
 @keyframes quitter{to{translate:0 36vh}}@keyframes voiler{to{opacity:.62}}@keyframes tendre{from{d:path("M0 100Q500 -96 1000 100")}to{d:path("M0 100Q500 100 1000 100")}}
@@ -150,7 +150,7 @@ footer{--fond:var(--nuit)}.etapes{--fond:#15233f}footer{position:relative;backgr
 @media(max-width:1020px){.institutions{grid-template-columns:minmax(0,1fr)}.deux{grid-template-columns:1fr}.mur-cadre{position:static}.deux .rapport{max-width:480px;margin:auto}}
 @media(max-width:859px){
   .tete{height:72px;gap:18px}.globe{width:52px;height:52px}.lo img{width:44px;height:44px}.devis-tete{display:none}
-  .anime .murs{height:860svh}.anime .etapes{height:290svh}.anime .mur1{top:95svh}
+  .anime .murs{height:977svh}.anime .etapes{height:326svh}.anime .mur1{top:95svh}
   .anime .piste section{padding:51svh var(--m) 26px;justify-content:flex-start}.anime .piste :is(section>*,p){max-width:100%}.anime .piste p{margin-top:16px;font-size:17.5px;line-height:1.4}
   h1{font-size:clamp(38px,11.6vw,58px)}h2,.piste h3{font-size:clamp(35px,10.2vw,52px)}
   .anime .etapes h2{top:86px;font-size:22px}

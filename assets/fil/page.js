@@ -1,7 +1,7 @@
 // Portfolio « Le fil d'or » : les murs en 3D, l'en-tête, le menu, les cadres suspendus et les titres.
-import { mur } from './mur.js?v=20261231a';
-import { logo } from './logo.js?v=20261231a';
-import { ACCUEIL, PROFIL } from './dessins-portfolio.js?v=20261231a';
+import { mur } from './mur.js?v=20261231b';
+import { logo } from './logo.js?v=20261231b';
+import { ACCUEIL, PROFIL } from './dessins-portfolio.js?v=20261231b';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const racine = document.documentElement, tete = $('.tete'), CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;

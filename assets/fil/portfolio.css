@@ -3,7 +3,7 @@
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(../fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(../fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 .tete nav{gap:clamp(16px,1.8vw,28px)}@media(max-width:1320px){.tete{gap:22px;font-size:18px}}
-.anime .murs.quatre{height:415svh}
+.anime .murs.quatre{height:451svh}
 .piste h1{font-size:clamp(44px,min(6vw,11svh),108px)}.piste .long h1{font-size:clamp(38px,min(4.5vw,8.2svh),84px);line-height:1}.lo.nu{font-size:27px}
 .corps h2{max-width:12em}.corps .large h2{max-width:none}
 .points{display:grid;gap:12px;max-width:44em}.points li{position:relative;padding-left:28px}.points li::before{content:"";position:absolute;left:0;top:.72em;width:14px;height:3px;border-radius:2px;background:var(--or)}
@@ -68,7 +68,7 @@ footer .pied__bas{margin-top:0}.pied__bas a{display:inline-flex;align-items:cent
 
 @media(max-width:1020px){.bref{grid-template-columns:minmax(0,1fr)}.bref .rapport{max-width:480px;margin:auto}.bref .mur-cadre{order:1}.niveaux li{grid-template-columns:190px 1fr}.niveaux p{grid-column:1/-1}}
 @media(max-width:859px){
-  .anime .murs.quatre{height:385svh}.anime .piste h1{font-size:clamp(34px,10.4vw,52px)}.anime .piste .long h1{font-size:clamp(28px,min(8.4vw,4.4svh),44px)}
+  .anime .murs.quatre{height:421svh}.anime .piste h1{font-size:clamp(34px,10.4vw,52px)}.anime .piste .long h1{font-size:clamp(28px,min(8.4vw,4.4svh),44px)}
   .bascule,.temps,.atelier .deux,.parcours,.encours,.etudes>div,.fin,.livres{grid-template-columns:minmax(0,1fr)}.bascule .etat{min-height:6.6em}
   .appareils{grid-template-columns:1fr 1fr;gap:56px 20px}.appareils li{grid-template-rows:100px auto auto 1fr}.icone{width:112px}.appareils h3{margin-top:32px;font-size:23px}.appareils :is(p){font-size:17.5px;line-height:1.4}
   .chiffres li{grid-template-columns:1fr}.travail>summary{grid-template-columns:1fr 26px;gap:8px 20px}.travail .genre{grid-row:auto;grid-column:1}.travail i{grid-row:1;grid-column:2}.travail .det{font-size:18px}
