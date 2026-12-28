@@ -1,7 +1,7 @@
 // Portfolio « Le fil d'or » : les murs en 3D, l'en-tête, le menu, les cadres suspendus et les titres.
-import { mur } from './mur.js?v=20261231c';
-import { logo } from './logo.js?v=20261231c';
-import { ACCUEIL, PROFIL } from './dessins-portfolio.js?v=20261231c';
+import { mur } from './mur.js?v=20261231d';
+import { logo } from './logo.js?v=20261231d';
+import { ACCUEIL, PROFIL } from './dessins-portfolio.js?v=20261231d';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const racine = document.documentElement, tete = $('.tete'), CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -10,10 +10,17 @@ const racine = document.documentElement, tete = $('.tete'), CALME = matchMedia('
    La première est construite tout de suite, les autres à leur approche. ---- */
 const SUITES = { accueil: () => ACCUEIL, profil: () => PROFIL };
 const zones = $$('.murs');
-const ton = (gauche, droite) => { tete.dataset.g = gauche.classList.contains('s') ? 's' : 'c'; tete.dataset.d = droite.classList.contains('s') ? 's' : 'c'; };
+// La couture entre deux murs passe sous l'en-tête : chaque mot change de couleur exactement à son passage
+const mots = $$('.te,.lo b,.al,nav a,.devis-tete,.burger', tete); let bords = [];
+const mesurer = () => { bords = mots.map(e => e.getBoundingClientRect().left); }; mesurer(); addEventListener('resize', mesurer); document.fonts?.ready.then(mesurer);
+const ton = (gauche, droite, x) => {
+  const g = gauche.classList.contains('s') ? 's' : 'c', d = droite.classList.contains('s') ? 's' : 'c', fendu = g !== d && x > 0 && x < innerWidth;
+  tete.dataset.g = x > 0 ? g : d; tete.dataset.d = x < innerWidth ? d : g; tete.classList.toggle('fendu', fendu);
+  if (fendu) mots.forEach((e, i) => e.style.setProperty('--c', `${(x - bords[i]).toFixed(1)}px`));
+};
 const surMur = new Set();
 if (racine.classList.contains('anime')) {
-  const tonDe = z => (g, d) => { if (surMur.has(z)) ton(g, d); };
+  const tonDe = z => (...m) => { if (surMur.has(z)) ton(...m); };
   const batir = async z => mur(z, { dessins: await SUITES[z.dataset.suite](), prise: 'prise' in z.dataset, entree: 'entree' in z.dataset, prologue: +z.dataset.prologue || 0, ton: tonDe(z) });
   batir(zones[0]);
   zones.slice(1).forEach(z => new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { io.disconnect(); batir(z); } }, { rootMargin: '150%' }).observe(z));
@@ -27,7 +34,7 @@ function entete() {
   const y = scrollY;
   zones.forEach(z => { const r = z.getBoundingClientRect(); surMur[r.top <= 40 && r.bottom > innerHeight * .85 ? 'add' : 'delete'](z); });
   const m = surMur.size > 0 && racine.classList.contains('anime');
-  tete.classList.toggle('mural', m);
+  tete.classList.toggle('mural', m); if (!m) tete.classList.remove('fendu');
   if (m || y < 80 || y < dernier - 4) { tete.classList.remove('partie'); racine.classList.remove('descend'); } else if (y > dernier + 4) { tete.classList.add('partie'); racine.classList.add('descend'); } // sur téléphone, le bouton WhatsApp s'efface aussi
   dernier = y;
 }

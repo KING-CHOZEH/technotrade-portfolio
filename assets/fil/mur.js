@@ -1,6 +1,6 @@
 // Un fil de laiton en 3D, tendu le long de murs peints. La page défile vers le bas, les murs passent de droite à gauche,
 // et chaque dessin se forme pendant que son mur entre. Une seule géométrie par mur, dessinée seulement quand quelque chose bouge.
-import * as T from './three-fil.js?v=20261231c';
+import * as T from './three-fil.js?v=20261231d';
 
 const CALME = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const H = 10, DIST = H / 2 / Math.tan(12 * Math.PI / 180), COTES = 12;
@@ -55,7 +55,7 @@ function reflets(rendu) {
 }
 
 /* zone : l'élément haut qui donne la course ; dedans, .fixe > canvas + .piste ; une <section data-mur="#couleur"> par mur.
-   dessins : un tracé par mur ; prologue : avant le deuxième mur, le premier dessin se démêle (en nombre de murs de défilement) ; entree : le fil arrive par le bord gauche du premier mur ; prise : le fil finit branché ; ton(gauche, droite) : mur sous le logo, mur sous le menu. */
+   dessins : un tracé par mur ; prologue : avant le deuxième mur, le premier dessin se démêle (en nombre de murs de défilement) ; entree : le fil arrive par le bord gauche du premier mur ; prise : le fil finit branché ; ton(gauche, droite, x) : murs de part et d'autre de la couture, et place de la couture à l'écran en pixels. */
 export function mur(zone, { dessins, prise = false, entree = false, prologue = 0, ton }) {
   const toile = zone.querySelector('canvas'), piste = zone.querySelector('.piste'), pages = [...piste.children], N = pages.length;
   const couleurs = pages.map(p => p.dataset.mur);
@@ -71,9 +71,12 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
   // Le nœud se défait par le bout qui mène à la suite (demele, de 0 à 1). Les roues dentées : chaque point du fil tourne autour de son axe (x, y, tours par tour de manivelle), son ombre aussi
   const demele = { value: 0 }, TIRER = 'float t = rang < 0. ? 0. : smoothstep(0., 1., demele * 1.75 - (1. - rang) * .75);';
   const manivelle = { value: 0 }, TOURNER = 'float g = axe.z * manivelle; mat2 rot = mat2(cos(g), sin(g), -sin(g), cos(g));\n';
+  // Le doigt : la souris (ou le toucher) accroche le fil, qui s'écarte puis vibre comme une corde (doigt : place, pousse : écart)
+  const doigt = { value: new T.Vector3() }, pousse = { value: new T.Vector3() }, elanDoigt = new T.Vector3();
+  const VIBRER = 'vec2 dm = transformed.xy - doigt.xy; float pm = exp(-dot(dm, dm) * .55); transformed.xy += pousse.xy * pm; transformed.z += length(pousse) * pm * .35;';
   const engrener = s => {
-    s.uniforms.manivelle = manivelle; s.uniforms.demele = demele;
-    s.vertexShader = 'attribute vec3 axe, tendu, tenduN; attribute float rang; uniform float manivelle, demele;\n' + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>\n{ ${TIRER} transformed = mix(transformed, tendu, t); } { ${TOURNER} transformed.xy = axe.xy + rot * (transformed.xy - axe.xy); }`)
+    s.uniforms.doigt = doigt; s.uniforms.pousse = pousse; s.uniforms.manivelle = manivelle; s.uniforms.demele = demele;
+    s.vertexShader = 'attribute vec3 axe, tendu, tenduN; attribute float rang; uniform float manivelle, demele; uniform vec3 doigt, pousse;\n' + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>\n{ ${TIRER} transformed = mix(transformed, tendu, t); } { ${TOURNER} transformed.xy = axe.xy + rot * (transformed.xy - axe.xy); } { ${VIBRER} }`)
       .replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>\n{ ${TIRER} objectNormal = normalize(mix(objectNormal, tenduN, t) + 1e-5); } { ${TOURNER} objectNormal.xy = rot * objectNormal.xy; }`);
   };
   const ombre = new T.MeshDepthMaterial({ depthPacking: 3201 }); ombre.onBeforeCompile = engrener; // 3201 : RGBADepthPacking
@@ -203,7 +206,7 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
     // D'un mur à l'autre, la caméra prend du recul puis se rapproche ; le texte suit la même échelle
     const p = ici, x = p * W, entre = p - Math.floor(p), recul = 1 + (CALME ? 0 : etroit ? .07 : .17) * 4 * entre * (1 - entre);
     piste.style.transform = `scale(${1 / recul}) translate3d(${-p * L}px,0,0)`;
-    cam.position.set(x + sx * 1.1, -sy * .7, DIST * recul); cam.lookAt(x + sx * .55, -sy * .35, 0);
+    cam.position.set(x + sx * 1.1, -sy * .7, DIST * recul * (1 - .03 * Math.abs(sx))); cam.lookAt(x, -sy * .35, 0); // on tourne autour du mur sans jamais découvrir le voisin
     // La lumière baisse sur le mur qu'on quitte et monte sur celui qui arrive ; elle suit aussi un peu la souris
     const aube = CALME ? 1 : lisse(0, .5, avance);
     murs.children.forEach((m, i) => { const l = lisse(1, .25, Math.abs(p - borne(i - 1, 0, N - 1))) * aube; m.material.color.copy(m.userData.teinte).multiplyScalar(1 - m.userData.nuit * (1 - l)); });
@@ -232,9 +235,12 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
       }
     }
     if (c !== actif) { actif = c; pages.forEach((e, i) => e.classList.toggle('la', i <= c)); }
-    ton(pages[borne(Math.floor(p + .06), 0, N - 1)], pages[borne(Math.floor(p + .86), 0, N - 1)]);
+    const m = borne(Math.floor(p), 0, N - 1); ton(pages[m], pages[borne(m + 1, 0, N - 1)], L * (.5 + (m + .5 - p) / recul));
+    // La corde : rappel vers sa place, amorti en une seconde environ
+    const q = Math.min(32, dt) / 1000, P = pousse.value; for (let j = 0; j < 4; j++) { elanDoigt.addScaledVector(P, -900 * q / 4).multiplyScalar(Math.exp(-6.5 * q / 4)); P.addScaledVector(elanDoigt, q / 4); }
+    const corde = P.length() + elanDoigt.length() / 30 > .004; if (!corde) { P.set(0, 0, 0); elanDoigt.set(0, 0, 0); }
     rendu.render(scene, cam); toile.classList.add('prete');
-    if (tourne || avance < 1 || elan !== null || ici !== but || demele.value !== tire || Math.abs(bx - sx) + Math.abs(by - sy) > .003) demander(); else avant = 0;
+    if (tourne || corde || avance < 1 || elan !== null || ici !== but || demele.value !== tire || Math.abs(bx - sx) + Math.abs(by - sy) > .003) demander(); else avant = 0;
   }
   function demander() { if (!trame && vis && !document.hidden && fil) trame = requestAnimationFrame(image); }
 
@@ -242,6 +248,18 @@ export function mur(zone, { dessins, prise = false, entree = false, prologue = 0
   addEventListener('scroll', lire, { passive: true }); document.addEventListener('visibilitychange', () => { avant = 0; demander(); });
   let largeur = 0; new ResizeObserver(() => { if (innerWidth !== largeur || Math.abs(toile.clientHeight - HT) > 90) { largeur = innerWidth; batir(); } }).observe(toile);
   if (!CALME) addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || !vis) return; bx = e.clientX / innerWidth - .5; by = e.clientY / innerHeight - .5; demander(); }, { passive: true });
+
+  // Le fil répond au passage de la souris et au toucher
+  const toucher = (e, dx, dy) => {
+    const r = toile.getBoundingClientRect(); if (e.clientY < r.top || e.clientY > r.bottom) return;
+    const u = H / HT; doigt.value.set(ici * W + (e.clientX - L / 2) * u, (HT / 2 - (e.clientY - r.top)) * u - sy * .35, 0);
+    elanDoigt.x = borne(elanDoigt.x + dx * u * 12, -13, 13); elanDoigt.y = borne(elanDoigt.y - dy * u * 12, -13, 13); demander();
+  };
+  if (!CALME) {
+    let X = null, Y = 0;
+    addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; if (X !== null && vis) toucher(e, e.clientX - X, e.clientY - Y); X = e.clientX; Y = e.clientY; }, { passive: true });
+    zone.addEventListener('pointerdown', e => { if (!e.target.closest('a,button')) toucher(e, 14, -26); }, { passive: true });
+  }
 
   const aller = i => scrollTo({ top: zone.offsetTop + (i && i + PRO) / (N - 1 + PRO) * course(), behavior: 'auto' });
   // Au clavier, un lien visé amène son mur

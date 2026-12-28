@@ -32,6 +32,9 @@ p{text-wrap:pretty}a{color:inherit;text-underline-offset:6px;text-decoration-thi
 .tete nav a{background:linear-gradient(var(--or),var(--or)) 100% calc(100% - 8px)/0 2px no-repeat;transition:background-size .45s cubic-bezier(.6,0,.2,1),color .25s}.tete nav a:hover{background-position:0 calc(100% - 8px);background-size:100% 2px}.tete .devis-tete{font-weight:600;text-decoration:underline}
 .lo{display:flex;align-items:center;gap:11px;margin-right:auto;font-size:25px;line-height:1;letter-spacing:-.015em;font-weight:600}.globe{position:relative;flex:none;width:64px;height:64px;display:grid;place-items:center}.lo img{width:52px;height:52px}.lo canvas{position:absolute;left:-22%;top:-22%;width:144%;height:144%;opacity:0}.lo canvas.prete{opacity:1}.globe:has(.prete) img{visibility:hidden}.lo b{font-weight:inherit;color:#855700;transition:color .25s}.tete.mural[data-g=s] .lo b{color:#ffc53a}.al{display:block;letter-spacing:.075em;margin-top:2px}
 .tete.mural[data-g=s] .lo,.tete.mural[data-d=s] :is(nav a,.devis-tete,.burger){color:#fff}
+.te,.lo b{padding-right:.08em;margin-right:-.08em}.tete.fendu{--ga:var(--nuit);--dr:#fff;--ga-or:#855700;--dr-or:#ffc53a}.tete.fendu[data-g=s]{--ga:#fff;--dr:var(--nuit);--ga-or:#ffc53a;--dr-or:#855700}
+.tete.fendu.mural :is(.te,.al,nav a,.devis-tete,.burger){color:transparent;background:linear-gradient(90deg,var(--ga) var(--c),var(--dr) 0);-webkit-background-clip:text;background-clip:text;transition:none}
+.tete.fendu.mural .lo b{color:transparent;background:linear-gradient(90deg,var(--ga-or) var(--c),var(--dr-or) 0);-webkit-background-clip:text;background-clip:text;transition:none}
 .burger{display:none;min-height:48px;padding:0 4px;border:0;background:none;font:600 19px Jost,sans-serif;cursor:pointer}
 #menu{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:18px var(--m) 40px;border:0;background:var(--or);color:var(--nuit)}
 #menu>button{display:block;margin-left:auto;min-height:48px;border:0;background:none;color:inherit;font:600 19px Jost,sans-serif;cursor:pointer}
@@ -51,6 +54,7 @@ p{text-wrap:pretty}a{color:inherit;text-underline-offset:6px;text-decoration-thi
 .anime .piste section>*{max-width:43vw}.anime .piste p{max-width:min(40vw,29em)}
 .anime .etapes h2{position:absolute;z-index:1;left:var(--m);top:112px;padding:0;background:none;font-size:clamp(24px,2vw,32px);letter-spacing:-.01em;line-height:1.1}
 .corps>section{position:relative;background:var(--fond,var(--perle));padding:var(--v) var(--m);scroll-margin-top:0}
+p,li,dd{text-wrap:pretty}
 .chapo{max-width:32em;margin-top:24px;font-size:clamp(19px,1.5vw,24px);line-height:1.45}
 
 /* Vidéo */
