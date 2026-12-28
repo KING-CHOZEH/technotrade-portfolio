@@ -1,0 +1,78 @@
+/* Portfolio « Le fil d'or ». S'ajoute à style.css, qui porte les couleurs, les espacements et les murs. */
+/* JetBrains Mono, pour le code (licence SIL Open Font License 1.1) */
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(../fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(../fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+.tete nav{gap:clamp(16px,1.8vw,28px)}@media(max-width:1320px){.tete{gap:22px;font-size:18px}}
+.anime .murs.quatre{height:451svh}
+.piste h1{font-size:clamp(44px,min(6vw,11svh),108px)}.piste .long h1{font-size:clamp(38px,min(4.5vw,8.2svh),84px);line-height:1}.lo.nu{font-size:27px}
+.corps h2{max-width:12em}.corps .large h2{max-width:none}
+.points{display:grid;gap:12px;max-width:44em}.points li{position:relative;padding-left:28px}.points li::before{content:"";position:absolute;left:0;top:.72em;width:14px;height:3px;border-radius:2px;background:var(--or)}
+.pendu .rapport h3{font-size:26px}
+
+/* En bref : le badge pendu au fil, les chiffres à droite */
+.bref{display:grid;grid-template-columns:minmax(330px,4fr) 7fr;gap:64px var(--g);align-items:start}.bref .mur-cadre{padding-top:84px}
+.rapport.badge dl{display:block;font-size:18px;line-height:1.35}.rapport.badge :is(dt,dd){padding:0;border:0;text-align:left}.rapport.badge dd{font-weight:400}.badge dl div{padding:12px 0;border-top:1px solid #0a152630}.badge dl div:first-child{border-top:0}.badge dt{font-weight:600}.badge::before{content:"";display:block;width:74px;height:12px;margin:-8px auto 20px;border-radius:6px;background:var(--perle);box-shadow:inset 0 1px 3px #0a152666}
+.chiffres{margin-top:var(--bloc)}.chiffres li{display:grid;grid-template-columns:minmax(0,5fr) 7fr;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:2px solid var(--nuit)}.chiffres li:last-child{border-bottom:2px solid var(--nuit)}.chiffres strong{font-size:clamp(34px,4.2vw,72px);font-weight:500;letter-spacing:-.035em;line-height:1;white-space:nowrap}
+
+/* Services : posés sur le fil */
+.offre{--fond:var(--ciel)}
+.appareils{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:72px clamp(24px,3vw,48px);margin:var(--bloc) 0 0;padding:0;list-style:none}
+.appareils li{display:grid;grid-template-rows:130px auto auto 1fr;position:relative}.appareils h3{margin-top:40px}.appareils p{margin-top:8px;max-width:19em}.appareils .fait{margin-top:14px;font-weight:600}
+.icone{align-self:end;display:block;width:150px;height:auto;overflow:visible}.icone .laiton path{stroke-width:4.4}.icone .laiton .corps{stroke-width:3}.icone .laiton .reflet{stroke-width:1}.icone .laiton .ombre{opacity:.16}
+.vif .icone path{stroke-dashoffset:1;transition:stroke-dashoffset 1.4s .15s cubic-bezier(.5,0,.3,1)}.vif .icone{opacity:0;transition:opacity .2s .15s}.vif .la>.icone{opacity:1}.vif .la>.icone path{stroke-dashoffset:0}
+.offre>.ac{margin-top:var(--bloc)}.offre>.ac p a{text-decoration:underline;font-weight:600}
+
+/* Projet phare : la bascule, puis les trois étapes */
+.projet{--fond:var(--nuit);color:#fff}.projet .chapo{max-width:38em}
+.bascule{display:grid;grid-template-columns:7fr 4fr;gap:32px var(--g);align-items:end;margin-top:var(--bloc)}html:not(.js) .bascule{display:none}
+.salles svg{display:block;width:100%;height:auto;overflow:visible}.salles p{display:grid;grid-template-columns:41.2% 41.2%;justify-content:space-between;margin-top:16px;text-align:center;font-weight:500}
+.boite{transition:translate 1s cubic-bezier(.6,0,.2,1)}.boite rect{fill:#15233f}.boite.passe{translate:530px 0}.boite circle{fill:#7cc4f5;transition:fill .4s .7s}.arret .boite circle{fill:#3b4a66;transition-delay:0s}
+.salles .laiton path{stroke-width:5}.salles .laiton .corps{stroke-width:3.4}.salles .laiton .reflet{stroke-width:1.1}.salles .laiton .ombre{stroke:#000;opacity:.4}.salles .baie path{stroke-width:9}.salles .baie .corps{stroke-width:6.4}.salles .baie .reflet{stroke-width:2}
+.bascule .etat{min-height:5.6em;font-size:clamp(20px,1.6vw,24px);line-height:1.4}.etat strong{display:block;margin-bottom:8px;font-size:clamp(28px,3vw,48px);font-weight:500;letter-spacing:-.02em;line-height:1.1}.bascule small{font-size:17px;opacity:.85}
+.commande{grid-column:1/-1}
+.jours{position:relative;height:72px}.jours input{position:absolute;inset:0;z-index:1;width:100%;height:100%;margin:0;background:none;cursor:grab;-webkit-appearance:none;appearance:none;touch-action:pan-y}
+.jours input::-webkit-slider-runnable-track{height:72px;background:none}.jours input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:27px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff 0 9%,#ffd06a 26%,#efb023 60%,#a86d10);box-shadow:0 5px 12px #0009}
+.jours input::-moz-range-track{height:72px;background:none}.jours input::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff 0 9%,#ffd06a 26%,#efb023 60%,#a86d10);box-shadow:0 5px 12px #0009}
+.jours input:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:12px}.bornes{display:flex;justify-content:space-between;gap:16px;margin-top:4px;font-size:18px}
+.temps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px var(--g);margin:var(--bloc) 0 0;padding:0;list-style:none}.temps p{margin-top:8px}.temps li{padding-top:20px;border-top:1px solid #ffffff4d}
+.resultat{margin-top:56px;font-size:clamp(24px,2.4vw,38px);line-height:1.25;font-weight:500;max-width:24em;text-wrap:balance}.uni{white-space:nowrap}.projet .outils{margin-top:24px;opacity:.85}
+
+/* Réalisations : une ligne chacune, le détail s'ouvre */
+.travaux{margin-top:var(--bloc);border-bottom:2px solid var(--nuit)}.travail{border-top:2px solid var(--nuit);scroll-margin-top:90px}
+.travail>summary{display:grid;grid-template-columns:7fr minmax(220px,3fr) 26px;gap:8px var(--g);align-items:center;padding:28px 0;cursor:pointer;list-style:none}.travail>summary::-webkit-details-marker{display:none}
+.travail .det{grid-column:1;font-size:19px;line-height:1.45;max-width:40em}.travail .genre{grid-row:1/3;grid-column:2;font-weight:600}.travail i{position:relative;grid-row:1/3;grid-column:3;width:26px;height:26px}
+.travail i::before,.travail i::after{content:"";position:absolute;inset:11px 0;border-radius:2px;background:currentColor;transition:rotate .35s}.travail i::after{rotate:90deg}.travail[open] i::after{rotate:0deg}
+@media(hover:hover){.travail>summary:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}}
+.dedans{display:grid;gap:24px;padding:8px 0 56px;max-width:52em}.dedans .ac{margin-top:0}.dedans .points{max-width:none}.outils{font-size:18px}.outils b{font-weight:600}
+.livres{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--g)}.livres a{padding:16px 0;border-top:1px solid #0a152640;text-decoration:none}.livres strong{display:block;font-weight:600;line-height:1.3}.livres span{font-size:18px}.livres a:hover strong{text-decoration:underline}
+
+/* Le code */
+.atelier{--fond:var(--bleu);color:#fff}.atelier .deux{grid-template-columns:7fr 5fr;margin-top:56px}
+.terminal{background:#070f1c;box-shadow:14px 22px 34px -12px #000a}.terminal figcaption{padding:16px 24px;border-bottom:1px solid #ffffff26;font-size:17px;font-weight:500}.terminal pre{margin:0;padding:24px;overflow-x:auto;font:400 15.5px/1.7 'JetBrains Mono',monospace;color:#e6edf6;tab-size:2}
+.terminal .c{color:#a9b8cf}.terminal .k{color:#ffd06a}.terminal .s{color:#9fd3f8}.terminal .f{color:#ffc53a}:not(pre)>code{font:.86em 'JetBrains Mono',monospace;padding:.1em .3em;background:#ffffff1f;overflow-wrap:anywhere}
+.explique p{margin-top:16px}.explique ol{display:grid;gap:14px;margin:32px 0 0;padding:0 0 0 1.3em}.explique li::marker{font-weight:600;color:#ffd06a}
+
+/* Parcours : le fil descend d'un poste à l'autre */
+.parcours{display:grid;grid-template-columns:5fr 7fr;gap:64px var(--g);align-items:start;--fond:var(--ciel)}
+@media(min-width:860px){.parcours h2{position:sticky;top:120px}}
+.pas{position:relative;margin:0;padding:0 0 0 84px;list-style:none;display:grid;gap:56px}.pas .quand{margin-top:8px;font-weight:600}.pas .points{margin-top:16px}
+
+/* Niveaux : un tour de fil par niveau */
+.niveaux{margin-top:var(--bloc)}.niveaux li{display:grid;grid-template-columns:190px 4fr 8fr;gap:16px var(--g);align-items:center;padding:36px 0;border-top:2px solid var(--nuit)}.niveaux li:last-child{border-bottom:2px solid var(--nuit)}.niveaux p{font-size:20px;line-height:1.6}
+.tours svg{display:block;width:180px;overflow:visible}.tours .laiton path{stroke-width:7}.tours .laiton .corps{stroke-width:4.8}.tours .laiton .reflet{stroke-width:1.5}
+.preuve .chapo a{font-weight:600}.badges small{display:block;margin-top:8px;font-size:17px;font-weight:400;line-height:1.4}.encours{display:grid;grid-template-columns:1fr 1fr;gap:32px var(--g);margin-top:48px;padding-top:32px;border-top:1px solid #0a152640}.encours h3{grid-column:1/-1}.encours strong{display:block;font-weight:600}
+.etudes{--fond:var(--nuit);color:#fff}.etudes>div{display:grid;grid-template-columns:1fr 1fr;gap:56px var(--g);margin-top:var(--bloc)}.etudes .points{margin-top:24px}.langues{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:56px;padding-top:28px;border-top:1px solid #ffffff4d;font-size:22px}.langues strong{font-weight:600}
+.fin{--fond:var(--roi);color:#fff;display:grid;grid-template-columns:7fr 4fr;gap:64px var(--g);align-items:start}.fin .bt{--survol:#fff;--encre:var(--nuit)}.fin dl div{padding:14px 0;border-top:1px solid #ffffff4d}.fin dt{font-size:17px}.fin dd a{display:inline-flex;align-items:center;min-height:44px;font-size:21px;font-weight:500;overflow-wrap:anywhere;text-decoration:none}.fin dd a:hover{text-decoration:underline}
+footer .pied__bas{margin-top:0}.pied__bas a{display:inline-flex;align-items:center;min-height:44px;margin-left:28px}
+.perdu{min-height:100svh;display:grid;align-content:center;justify-items:start;gap:24px;padding:72px var(--m);background:var(--nuit);color:#fff}.perdu svg{width:calc(100% + var(--m)*2);max-width:none;max-height:34svh;margin-left:calc(var(--m)*-1);overflow:visible}.perdu .bt{--survol:#fff;--encre:var(--nuit)}
+
+@media(max-width:1020px){.bref{grid-template-columns:minmax(0,1fr)}.bref .rapport{max-width:480px;margin:auto}.bref .mur-cadre{order:1}.niveaux li{grid-template-columns:190px 1fr}.niveaux p{grid-column:1/-1}}
+@media(max-width:859px){
+  .anime .murs.quatre{height:421svh}.anime .piste h1{font-size:clamp(34px,10.4vw,52px)}.anime .piste .long h1{font-size:clamp(28px,min(8.4vw,4.4svh),44px)}
+  .bascule,.temps,.atelier .deux,.parcours,.encours,.etudes>div,.fin,.livres{grid-template-columns:minmax(0,1fr)}.bascule .etat{min-height:6.6em}
+  .appareils{grid-template-columns:1fr 1fr;gap:56px 20px}.appareils li{grid-template-rows:100px auto auto 1fr}.icone{width:112px}.appareils h3{margin-top:32px;font-size:23px}.appareils :is(p){font-size:17.5px;line-height:1.4}
+  .chiffres li{grid-template-columns:1fr}.travail>summary{grid-template-columns:1fr 26px;gap:8px 20px}.travail .genre{grid-row:auto;grid-column:1}.travail i{grid-row:1;grid-column:2}.travail .det{font-size:18px}
+  .pas{padding-left:60px;gap:44px}.terminal pre{padding:18px;font-size:14px}.niveaux li{grid-template-columns:1fr}.niveaux p{font-size:18.5px}.pied__bas a{margin:0 24px 0 0}
+}
+@media(max-width:359px){.appareils{grid-template-columns:1fr}}
+@media(max-height:780px) and (max-width:859px){.anime .piste h1{font-size:clamp(30px,min(10vw,5.2svh),52px)}.anime .piste .long h1{font-size:clamp(26px,min(8vw,4.2svh),42px)}}
